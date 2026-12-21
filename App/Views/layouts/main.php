@@ -1,5 +1,7 @@
 <?php
 
+/** @var mixed $content */
+
 use Base\Module\Session;
 
 $flashSuccess = Session::getFlash("success");

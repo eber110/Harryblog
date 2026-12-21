@@ -1,4 +1,5 @@
 <?php
+/** @var mixed $article */
 
 use Base\Module\Session;
 

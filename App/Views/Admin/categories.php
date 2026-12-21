@@ -1,4 +1,5 @@
 <?php
+/** @var mixed $editCategory */
 
 use Base\Module\Session;
 

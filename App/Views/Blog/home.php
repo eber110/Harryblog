@@ -6,7 +6,7 @@
 
 <?php _if(!empty($breaking), "Blog.Partes.cintaUltimaHora", "part", ["breaking" => $breaking ?? []]); ?>
 
-<div class="np-front-layout mt32 gap36">
+<div class="np-front-layout mt32 gap36 text-protected">
   <div class="np-front-main">
     <?php if (!empty($lead)): ?>
       <?php _part("Blog.Partes.primeraPlana", ["lead" => $lead]); ?>
