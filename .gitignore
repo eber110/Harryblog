@@ -1,0 +1,45 @@
+# ============================================================================
+# .gitignore generado por Eber Framework (Config -> GitHub)
+# Perfil: public_showcase | CI: desactivado
+# ============================================================================
+
+# --- Reglas obligatorias de seguridad y runtime (bloqueadas) ---
+/vendor/
+.env
+.env.*
+!.env.example
+*.vault.php
+*.key.php
+App/Config/compiled.config.php
+App/Config/secrets.vault.php
+App/Config/*.local.json
+App/Safety/vault.key.php
+deploy.php
+deploy.json
+/dist/
+/backups/
+*.zip
+/App/Public/Min/
+/Cache/*
+!/Cache/.gitkeep
+/Logs/*
+!/Logs/.gitkeep
+/Uploads/*
+!/Uploads/.gitkeep
+/Database/*
+!/Database/.gitkeep
+*.mmdb
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.vscode/
+
+# --- Reglas opcionales del repositorio ---
+*.md
+!README.md
+/Docs/
+/.agents/
+AGENTS.md
+/App/Safety/
+/.github/
+composer.lock

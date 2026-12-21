@@ -1,0 +1,71 @@
+{
+  "site_name": "El Profeta del Código",
+  "site_url": "http://harry",
+  "title_template": "{title} | {site_name}",
+  "description": "Periódico digital de programación, desarrollo de videojuegos y nuevas tecnologías de software dirigido por Eber Sánchez Cornejo.",
+  "keywords": "programación, videojuegos, gamedev, nuevas tecnologías, PHP 8, IA, arquitectura de software, Eber Sánchez Cornejo",
+  "author": "Eber Sánchez Cornejo",
+  "default_robots": "index, follow",
+  "og_locale": "es_CL",
+  "og_type": "website",
+  "og_image": "/App/Public/Img/portada-programacion.webp",
+  "twitter_card": "summary_large_image",
+  "twitter_site": "@eberestudio",
+  "no_index_hosts": [],
+  "no_index_routes": [
+    "/redaccion*",
+    "/api*",
+    "/_frame*",
+    "/sitemap.xml",
+    "/robots.txt"
+  ],
+  "auto_routes_enabled": true,
+  "robots": {
+    "user_agent": "*",
+    "allow": ["/"],
+    "disallow": ["/redaccion", "/api", "/_frame/"],
+    "include_sitemap": true,
+    "custom_rules": ""
+  },
+  "sitemap": {
+    "exclude_routes": [
+      "/sitemap.xml",
+      "/robots.txt",
+      "/redaccion*",
+      "/api*",
+      "/_frame/*"
+    ],
+    "default_changefreq": "weekly",
+    "default_priority": "0.8",
+    "route_options": {
+      "/": {
+        "changefreq": "daily",
+        "priority": "1.0"
+      },
+      "/archivo": {
+        "changefreq": "daily",
+        "priority": "0.9"
+      },
+      "/sobre-el-autor": {
+        "changefreq": "monthly",
+        "priority": "0.7"
+      },
+      "/contacto": {
+        "changefreq": "monthly",
+        "priority": "0.6"
+      }
+    }
+  },
+  "person_schema": {
+    "enabled": true,
+    "name": "Eber Sánchez Cornejo",
+    "url": "https://www.ebersanchez.cl",
+    "job_title": "Desarrollador Full-Stack y Editor de El Profeta del Código",
+    "knows_about": "PHP 8, Arquitectura MVC, Desarrollo de Videojuegos, WebAssembly, Inteligencia Artificial, JavaScript Vanilla",
+    "same_as": [
+      "https://github.com/eber110",
+      "https://x.com/eberestudio",
+      "https://www.linkedin.com/in/eber-s%C3%A1nchez-cornejo-08b1456a/"
+    ]
+  }
+}

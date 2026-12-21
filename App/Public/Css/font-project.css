@@ -1,0 +1,60 @@
+
+/* ==========================================================================
+   🔤 FUENTE ESTÁTICA: UnifrakturMaguntia (Peso: 400)
+   ========================================================================== */
+
+@font-face {
+  font-family: 'UnifrakturMaguntia';
+  src: url('/App/Rsc/Fonts/unifrakturmaguntia/UnifrakturMaguntia-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.fontMasthead {
+  font-family: 'UnifrakturMaguntia' !important;
+}
+
+.fontMasthead400 {
+  font-family: 'UnifrakturMaguntia' !important;
+  font-weight: 400 !important;
+}
+
+/* ==========================================================================
+   🔤 FUENTE VARIABLE: Newsreader (Pesos: 400..800, Normal + Cursiva)
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Newsreader';
+  src: url('/App/Rsc/Fonts/newsreader/Newsreader-Variable.woff2') format('woff2');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Newsreader';
+  src: url('/App/Rsc/Fonts/newsreader/Newsreader-Variable-Italic.woff2') format('woff2');
+  font-weight: 400 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+.fontEditorial {
+  font-family: 'Newsreader', Georgia, 'Times New Roman', serif !important;
+}
+
+.fontEditorial400 {
+  font-family: 'Newsreader', Georgia, 'Times New Roman', serif !important;
+  font-weight: 400 !important;
+}
+
+.fontEditorial600 {
+  font-family: 'Newsreader', Georgia, 'Times New Roman', serif !important;
+  font-weight: 600 !important;
+}
+
+.fontEditorial700 {
+  font-family: 'Newsreader', Georgia, 'Times New Roman', serif !important;
+  font-weight: 700 !important;
+}

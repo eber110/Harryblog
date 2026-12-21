@@ -1,0 +1,70 @@
+{
+    "priority": [
+        "aaSvgStore.js",
+        "querie.js",
+        "lang.js",
+        "uiFormUtils.js",
+        "http.js",
+        "confirmDialog.js",
+        "notification.js"
+    ],
+    "exclude": [
+        "accordion.js",
+        "adjustSizeHeight.js",
+        "animations.js",
+        "autoSubmitForm.js",
+        "backgroundMotionText.js",
+        "carousel.js",
+        "combobox.js",
+        "commandPalette.js",
+        "copyToClipboard.js",
+        "cropImage.js",
+        "cutPhrase.js",
+        "dataTable.js",
+        "datePicker.js",
+        "drawer.js",
+        "fileDropzone.js",
+        "floatingScroll.js",
+        "hamburgerMenu.js",
+        "hideNavigationPath.js",
+        "imageGallery.js",
+        "inlineCarousel.js",
+        "modalMenu.js",
+        "multiStepForm.js",
+        "otpCodeInput.js",
+        "protectedMenuImage.js",
+        "rangeSlider.js",
+        "ratingInput.js",
+        "remoteContent.js",
+        "repeat_camp.js",
+        "scrollMemory.js",
+        "scrollObserver.js",
+        "sidebar.js",
+        "sortableContent.js",
+        "stepperInput.js",
+        "tabs.js",
+        "textAnimator.js",
+        "timePicker.js",
+        "toast.js",
+        "tooltip.js",
+        "verticalMenu.js"
+    ],
+    "functions": {
+        "defer": {
+            "initDarkMode": [],
+            "codeBlock": [],
+            "textLimiter": [],
+            "tagsInput": [],
+            "passwordInput": [],
+            "dropdown": [],
+            "switchInput": [],
+            "loadImgModern": [],
+            "modal": [],
+            "toUp": [
+                "back1 textc"
+            ],
+            "editorialShare": []
+        },
+        "async": {}
+    }
+}

@@ -1,0 +1,106 @@
+{
+  "layout": {
+    "font": "'Newsreader', Georgia, 'Times New Roman', serif",
+    "fontSize": "20px",
+    "widthWindow": "1320px",
+    "scrollbarWidth": "thin",
+    "scrollbarHide": "none",
+    "mediaQueries": [
+      {
+        "slug": "phone",
+        "jit": "sml",
+        "label": "Móvil (Phone)",
+        "min": null,
+        "max": 576
+      },
+      {
+        "slug": "tablet",
+        "jit": "mid",
+        "label": "Tablet",
+        "min": 577,
+        "max": 992
+      },
+      {
+        "slug": "desk",
+        "jit": "desk",
+        "label": "Escritorio (Desktop)",
+        "min": 993,
+        "max": null
+      }
+    ]
+  },
+  "light": {
+    "body": "#F4ECD8",
+    "text": {
+      "primary": "#1C1915",
+      "secondary": "#FAF6EA",
+      "inactive": "#5A5144"
+    },
+    "colors": [
+      "#1C1915",
+      "#7C1D1D",
+      "#EAE0C6",
+      "#C8B894",
+      "#3A3126",
+      "#241E17"
+    ]
+  },
+  "dark": {
+    "auto": false,
+    "body": "#171411",
+    "text": {
+      "primary": "#EFE6D0",
+      "secondary": "#171411",
+      "inactive": "#B5A88F"
+    },
+    "colors": [
+      "#EFE6D0",
+      "#D46A5E",
+      "#211D18",
+      "#3F372C",
+      "#C9BEA6",
+      "#E6DBC2"
+    ]
+  },
+  "status": {
+    "success": "#246B3B",
+    "caution": "#A66316",
+    "danger": "#9B1C1C"
+  },
+  "inputs": {
+    "preset": "minimal",
+    "triggerBg": "body",
+    "triggerText": "texto",
+    "triggerBorder": "color4",
+    "surfaceBg": "back3",
+    "surfaceText": "texto",
+    "surfaceMuted": "text-inactive",
+    "surfaceBorder": "color4",
+    "placeholderColor": "text-inactive",
+    "placeholderSize": 18,
+    "secondaryText": "text-inactive",
+    "secondaryFontSize": 18,
+    "btnPrimaryBg": "back1",
+    "btnPrimaryText": "textw",
+    "btnPrimaryBorder": "transparent",
+    "btnSecondaryBg": "back3",
+    "btnSecondaryText": "texto",
+    "btnSecondaryBorder": "color4",
+    "accentColor": "color2",
+    "accentText": "textw",
+    "trackBg": "back4",
+    "thumbBg": "body",
+    "borderWidth": 1,
+    "focusRing": "color2",
+    "focusOutline": false,
+    "radius": 4,
+    "touchSize": 48,
+    "fontSize": 18,
+    "gap": 10,
+    "fieldGap": 16,
+    "boxPadding": 14,
+    "shadow": "soft",
+    "blur": 6,
+    "mobileSheet": true
+  }
+}
