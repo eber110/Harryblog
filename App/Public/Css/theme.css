@@ -8,6 +8,7 @@
 :root {
   --np-paper: var(--body);
   --np-paper-grain: url('/App/Public/Img/paper-grain.svg');
+  --np-grain-opacity: 0.18; /* Intensidad del granulado en modo claro (0 = apagado, 1 = máximo) */
   --np-surface: var(--back-color3);
   --np-ink: var(--text-primary);
   --np-ink-inv: var(--text-secondary);
@@ -41,6 +42,7 @@
 [data-theme="dark"] {
   --np-paper: var(--body);
   --np-paper-grain: url('/App/Public/Img/paper-grain-dark.svg');
+  --np-grain-opacity: 0.18; /* Intensidad del granulado en modo oscuro (0 = apagado, 1 = máximo) */
   --np-surface: var(--back-color3);
   --np-ink: var(--text-primary);
   --np-ink-inv: var(--text-secondary);
@@ -72,32 +74,25 @@
 }
 
 body {
+  position: relative;
   background-color: var(--np-paper);
   color: var(--np-ink);
   font-family: var(--font);
   font-size: 20px;
   line-height: 1.6;
-  background-image: var(--np-paper-grain);
-  background-repeat: repeat;
-  background-size: 320px 320px;
 }
 
-/* Textura SVG continua de papel prensa sobre las superficies editoriales */
-.np-utility-bar,
-.np-seal-box,
-.np-breaking-bar,
-.np-plate,
-.np-card,
-.np-side-box,
-.np-side-box-tinted,
-.np-section-card,
-.np-comment-card,
-.np-article-body blockquote,
-.np-footer,
-.modal-overlay .np-sections-sheet {
+/* Capa SVG de granulado de papel prensa (controlada por --np-grain-opacity) */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
   background-image: var(--np-paper-grain);
   background-repeat: repeat;
   background-size: 320px 320px;
+  opacity: var(--np-grain-opacity);
 }
 
 /* Utilidad de accesibilidad skip-to-content */
@@ -1541,19 +1536,8 @@ button.ui-btn-primary:hover {
 }
 
 @media print {
-  body,
-  .np-utility-bar,
-  .np-seal-box,
-  .np-breaking-bar,
-  .np-plate,
-  .np-card,
-  .np-side-box,
-  .np-side-box-tinted,
-  .np-section-card,
-  .np-comment-card,
-  .np-article-body blockquote,
-  .np-footer {
-    background-image: none !important;
+  body::before {
+    display: none !important;
   }
 
   .np-utility-bar,
