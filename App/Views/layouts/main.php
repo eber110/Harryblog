@@ -15,7 +15,11 @@ $flashWarning = Session::getFlash("warning");
   "activeNav"  => $activeNav ?? "",
 ]); ?>
 
-<main id="main-content" class="container np-main pt36 pb56">
+<main
+  id="main-content"
+  class="container np-main pt36 pb56 page-transition pt-ink pt-origin-center pt-mobile-lite"
+  data-pt-exclude="/redaccion,/es/redaccion,/en/redaccion,/admin"
+>
   <?php if (!empty($flashSuccess)): ?>
     <div class="np-alert np-alert-success mb28 p18 br4" role="status">
       <?= svg("check", "x20") ?>

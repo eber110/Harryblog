@@ -398,7 +398,7 @@ body {
   position: relative;
 }
 
-.np-breaking-slide {
+.np-breaking-slide:not(.pt-slide) {
   grid-area: 1 / 1;
   opacity: 0;
   visibility: hidden;
@@ -407,7 +407,7 @@ body {
   transition: opacity 550ms ease, transform 550ms ease, visibility 550ms ease;
 }
 
-.np-breaking-slide.is-active {
+.np-breaking-slide:not(.pt-slide).is-active {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;

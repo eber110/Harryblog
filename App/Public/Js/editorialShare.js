@@ -150,6 +150,7 @@ function initBreakingRotator() {
   const prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   document.querySelectorAll("[data-breaking-rotator]").forEach((bar) => {
+    if (bar.classList.contains("pt-slider")) return;
     if (bar.dataset.npBreakingBound === "1") return;
     bar.dataset.npBreakingBound = "1";
 

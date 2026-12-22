@@ -40,7 +40,7 @@ $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . (
           <span class="np-icon-moon"><?= svg("moon", "x18") ?></span>
         </button>
 
-        <a href="<?= eUrl(langUrl($isLogged ? "/redaccion" : "/redaccion/acceso")) ?>" class="np-util-btn flex flex-row center-center gap8 x18">
+        <a href="<?= eUrl(langUrl($isLogged ? "/redaccion" : "/redaccion/acceso")) ?>" class="np-util-btn flex flex-row center-center gap8 x18" data-no-transition>
           <?= svg($isLogged ? "file-pen" : "lock", "x16") ?>
           <span class="no-phone"><?= e(__("blog.nav.newsroom")) ?></span>
         </a>
