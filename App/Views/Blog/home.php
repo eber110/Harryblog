@@ -18,7 +18,7 @@
 
     <section class="mt40" aria-labelledby="latest-dispatches-title">
       <div class="np-section-head flex flex-row flex-column-sml center-between gap16 pb16 mb24">
-        <div>
+        <div class="np-section-head-copy">
           <h2 id="latest-dispatches-title" class="x28 bold600"><?= e(__("blog.home.latest_heading")) ?></h2>
           <p class="x18 text-muted mt6"><?= e(__("blog.home.latest_sub")) ?></p>
         </div>

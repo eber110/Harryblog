@@ -11,7 +11,7 @@ $articles = $paginated["data"] ?? [];
     "heading"     => __("blog.admin.articles_manage"),
   ]); ?>
 
-  <div class="np-side-box p20 br4 overflow-auto">
+  <div class="np-side-box p20 br4 np-table-scroll">
     <table class="np-table w100">
       <thead>
         <tr>

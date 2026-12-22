@@ -45,7 +45,7 @@ GraphicsModule::configStyle([
   </div>
 
   <div class="np-side-box p24 br4">
-    <h2 class="np-side-heading x22 bold600 pb12 mb20 flex flex-row center-start gap10">
+    <h2 class="np-side-heading np-icon-heading x22 bold600 pb12 mb20 flex flex-row center-start gap10">
       <?= svg("chart-column-solid", "x20 color2") ?>
       <span><?= e(__("blog.admin.chart_views_title")) ?></span>
     </h2>

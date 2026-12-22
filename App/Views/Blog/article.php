@@ -38,11 +38,11 @@ $catUrl = langUrl("/seccion/" . (string)($article["category_slug"] ?? "programac
       <p class="np-lead-subtitle x22 mb22"><?= e((string)$article["subtitle"]) ?></p>
     <?php endif; ?>
 
-    <div class="np-article-meta flex flex-row wrap center-between gap14 py16 mb24 x18 text-muted tabular-nums">
-      <div class="flex flex-row wrap center-start gap16">
-        <span class="bold600"><?= e(__("blog.article.byline", ["author" => (string)($article["author_name"] ?: AUTHOR_NAME)])) ?></span>
-        <span class="flex flex-row center-start gap6"><?= svg("clock", "x16") ?><span><?= e(__("blog.article.reading_time", ["minutes" => (int)($article["reading_minutes"] ?? 5)])) ?></span></span>
-        <span class="flex flex-row center-start gap6"><?= svg("eye", "x16") ?><span><?= e(__("blog.article.views_label", ["count" => number_format((int)($article["views_count"] ?? 0), 0, ",", ".")])) ?></span></span>
+    <div class="np-article-meta flex flex-row wrap center-between gap14 pt16 pb16 mb24 x18 text-muted tabular-nums">
+      <div class="np-meta-group flex flex-row wrap center-start gap16">
+        <span class="np-meta-item bold600"><?= e(__("blog.article.byline", ["author" => (string)($article["author_name"] ?: AUTHOR_NAME)])) ?></span>
+        <span class="np-meta-item flex flex-row center-start gap6"><?= svg("clock", "x16") ?><span><?= e(__("blog.article.reading_time", ["minutes" => (int)($article["reading_minutes"] ?? 5)])) ?></span></span>
+        <span class="np-meta-item flex flex-row center-start gap6"><?= svg("eye", "x16") ?><span><?= e(__("blog.article.views_label", ["count" => number_format((int)($article["views_count"] ?? 0), 0, ",", ".")])) ?></span></span>
       </div>
       <button type="button" class="np-util-btn flex flex-row center-center gap8 x18" data-print-article>
         <?= svg("Custom/newspaper", "x16") ?>

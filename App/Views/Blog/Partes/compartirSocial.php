@@ -9,14 +9,14 @@ $articleSlug = (string)($articleSlug ?? "");
 $sharesCount = (int)($sharesCount ?? 0);
 ?>
 <section
-  class="np-share-strip py18 my28 text-protected"
+  class="np-share-strip pt18 pb18 mt28 mb28 text-protected"
   aria-labelledby="share-dispatch-heading"
   data-share-panel
   data-share-slug="<?= e($articleSlug) ?>"
   data-share-endpoint="<?= eUrl(langUrl("/api/v1/articulos/" . $articleSlug . "/compartir")) ?>"
 >
   <div class="flex flex-row flex-column-sml center-between gap10 mb14">
-    <h2 id="share-dispatch-heading" class="x18 bold600 flex flex-row center-start gap8">
+    <h2 id="share-dispatch-heading" class="np-icon-heading x18 bold600 flex flex-row center-start gap8">
       <?= svg("share-node", "x16 color2") ?>
       <span><?= e(__("blog.share.heading")) ?></span>
     </h2>

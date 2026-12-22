@@ -93,7 +93,7 @@ $val = static function (string $key, mixed $default = "") use ($editTag): mixed 
       </form>
     </div>
 
-    <div class="np-side-box p24 br4 overflow-auto">
+    <div class="np-side-box p24 br4 np-table-scroll">
       <?php if (!empty($tags)): ?>
         <table class="np-table w100">
           <thead>

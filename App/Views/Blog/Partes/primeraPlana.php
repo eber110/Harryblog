@@ -56,12 +56,12 @@ $pubDate = !empty($lead["published_at"]) ? date("d/m/Y", strtotime((string)$lead
     </p>
   </div>
 
-  <div class="np-story-meta flex flex-row flex-column-sml center-between gap16 py16">
-    <div class="flex flex-row wrap center-start gap16 x18 text-muted tabular-nums">
-      <span class="bold600"><?= e(__("blog.article.byline", ["author" => (string)($lead["author_name"] ?: AUTHOR_NAME)])) ?></span>
-      <span class="flex flex-row center-start gap6"><?= svg("clock", "x16") ?><span><?= e(__("blog.article.reading_time", ["minutes" => (int)($lead["reading_minutes"] ?? 5)])) ?></span></span>
-      <span class="flex flex-row center-start gap6"><?= svg("eye", "x16") ?><span><?= e(__("blog.article.views_label", ["count" => number_format((int)($lead["views_count"] ?? 0), 0, ",", ".")])) ?></span></span>
-      <span class="flex flex-row center-start gap6"><?= svg("share-node", "x16") ?><span><?= e(__("blog.article.shares_label", ["count" => number_format((int)($lead["shares_count"] ?? 0), 0, ",", ".")])) ?></span></span>
+  <div class="np-story-meta flex flex-row flex-column-sml center-between gap16 pt16 pb16">
+    <div class="np-meta-group flex flex-row wrap center-start gap16 x18 text-muted tabular-nums">
+      <span class="np-meta-item bold600"><?= e(__("blog.article.byline", ["author" => (string)($lead["author_name"] ?: AUTHOR_NAME)])) ?></span>
+      <span class="np-meta-item flex flex-row center-start gap6"><?= svg("clock", "x16") ?><span><?= e(__("blog.article.reading_time", ["minutes" => (int)($lead["reading_minutes"] ?? 5)])) ?></span></span>
+      <span class="np-meta-item flex flex-row center-start gap6"><?= svg("eye", "x16") ?><span><?= e(__("blog.article.views_label", ["count" => number_format((int)($lead["views_count"] ?? 0), 0, ",", ".")])) ?></span></span>
+      <span class="np-meta-item flex flex-row center-start gap6"><?= svg("share-node", "x16") ?><span><?= e(__("blog.article.shares_label", ["count" => number_format((int)($lead["shares_count"] ?? 0), 0, ",", ".")])) ?></span></span>
     </div>
 
     <a href="<?= eUrl($leadUrl) ?>" class="np-btn-primary flex flex-row center-center gap8 x18">

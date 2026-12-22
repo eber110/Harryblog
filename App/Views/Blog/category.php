@@ -9,7 +9,7 @@ $articles = $paginated["data"] ?? [];
 <div class="np-front-layout gap36 text-protected">
   <div class="np-front-main">
     <header class="np-section-banner pb24 mb28">
-      <div class="flex flex-row center-start gap10 mb10">
+      <div class="np-icon-heading flex flex-row center-start gap10 mb10">
         <?= svg((string)($category["icon"] ?? "Custom/newspaper"), "x20 color2") ?>
         <span class="x18 bold600 color2 tabular-nums">
           <?= e(__("blog.category.badge")) ?> · <?= e((string)($category["edition_code"] ?? "")) ?>

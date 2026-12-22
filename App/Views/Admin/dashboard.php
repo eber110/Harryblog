@@ -18,9 +18,9 @@ $testEmail = (string)($testEmail ?? AUTHOR_EMAIL);
 
   <?php _component("Admin.ResumenEditorial"); ?>
 
-  <div class="np-side-box np-side-box-tinted p24 br4 my28 flex flex-row flex-column-sml center-between gap20">
+  <div class="np-side-box np-side-box-tinted p24 br4 mt28 mb28 flex flex-row flex-column-sml center-between gap20">
     <div>
-      <h2 class="x22 bold600 flex flex-row center-start gap10">
+      <h2 class="np-icon-heading x22 bold600 flex flex-row center-start gap10">
         <?= svg("email", "x20 color2") ?>
         <span><?= e(__("blog.admin.mail_test_title")) ?></span>
       </h2>

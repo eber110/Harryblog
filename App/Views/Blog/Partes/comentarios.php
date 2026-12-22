@@ -13,8 +13,8 @@ $formErrors = $formErrors ?? [];
 <section id="debate-lectores" class="np-comments-section mt40 pt28 text-protected" aria-labelledby="comments-heading">
   <div class="np-double-rule mb24" aria-hidden="true"></div>
 
-  <div class="flex flex-row center-between gap12 mb24">
-    <h2 id="comments-heading" class="x26 bold600 flex flex-row center-start gap10">
+  <div class="flex flex-row wrap center-between gap12 mb24">
+    <h2 id="comments-heading" class="np-icon-heading x26 bold600 flex flex-row center-start gap10">
       <?= svg("comment", "x20 color2") ?>
       <span><?= e(__("blog.comments.heading")) ?></span>
     </h2>

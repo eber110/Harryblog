@@ -3,7 +3,7 @@
 $categories = $categories ?? [];
 ?>
 <footer class="np-footer w100 mt48 text-protected">
-  <div class="container py40">
+  <div class="container pt40 pb40">
     <div class="np-double-rule mb28" aria-hidden="true"></div>
 
     <div class="np-footer-grid gap32 pb28">
@@ -64,7 +64,7 @@ $categories = $categories ?? [];
       </div>
     </div>
 
-    <div class="np-single-rule my20" aria-hidden="true"></div>
+    <div class="np-single-rule mt20 mb20" aria-hidden="true"></div>
 
     <div class="flex flex-row flex-column-sml center-between gap14 x18 text-muted">
       <span><?= e(__("blog.brand.copyright", ["year" => date("Y")])) ?></span>

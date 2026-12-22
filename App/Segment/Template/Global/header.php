@@ -19,9 +19,9 @@ $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . (
 ?>
 <header class="np-header w100 text-protected">
   <div class="np-utility-bar">
-    <div class="container flex flex-row center-between wrap gap12 py12">
-      <div class="np-utility-meta flex flex-row center-start gap12 x18">
-        <span class="flex flex-row center-start gap8">
+    <div class="container flex flex-row center-between wrap gap12 pt12 pb12">
+      <div class="np-utility-meta flex flex-row center-start gap10 x18">
+        <span class="np-meta-item flex flex-row center-start gap8">
           <?= svg("Custom/newspaper", "x16 color2") ?>
           <span><?= e(__("blog.brand.edition_banner")) ?></span>
         </span>
@@ -74,7 +74,7 @@ $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . (
 
     <div class="np-double-rule" aria-hidden="true"></div>
 
-    <div class="np-nav-bar flex flex-row center-between py14">
+    <div class="np-nav-bar flex flex-row center-between pt14 pb14">
       <button
         type="button"
         id="np-mobile-menu-btn"
@@ -157,7 +157,7 @@ $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . (
             </ul>
           </nav>
 
-          <div class="np-single-rule my16" aria-hidden="true"></div>
+          <div class="np-single-rule mt16 mb16" aria-hidden="true"></div>
           <div class="np-sheet-footer flex flex-row wrap center-between gap10 x18 text-muted">
             <span><?= e(AUTHOR_SHORT) ?> · <?= e(BLOG_EDITION_CITY) ?></span>
             <a href="<?= eUrl(langUrl($isLogged ? "/redaccion" : "/redaccion/acceso")) ?>" class="np-inline-link np-sheet-footer-link bold600">
@@ -168,7 +168,7 @@ $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . (
       </div>
 
       <nav id="np-primary-nav" class="np-primary-nav w100" aria-label="<?= e(__("blog.nav.main_label")) ?>">
-        <ul class="np-nav-list flex flex-row center-center wrap gap10">
+        <ul class="np-nav-list flex flex-row center-center wrap gap6">
           <li>
             <a href="<?= eUrl(langUrl("/")) ?>" class="np-nav-link <?= $activeNav === "home" ? "is-active" : "" ?>" <?= $activeNav === "home" ? 'aria-current="page"' : "" ?>>
               <?= e(__("blog.nav.front_page")) ?>

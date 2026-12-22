@@ -33,7 +33,7 @@ $showNewsletter = (bool)($showNewsletter ?? true);
 
   <?php if ($showNewsletter): ?>
     <section class="np-side-box np-side-box-tinted p24 br4" aria-labelledby="newsletter-heading">
-      <div class="flex flex-row center-start gap10 mb10">
+      <div class="np-icon-heading flex flex-row center-start gap10 mb10">
         <?= svg("email", "x20 color2") ?>
         <h2 id="newsletter-heading" class="x22 bold600"><?= e(__("blog.sidebar.newsletter_title")) ?></h2>
       </div>
