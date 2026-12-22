@@ -7,6 +7,7 @@
 
 :root {
   --np-paper: var(--body);
+  --np-paper-grain: url('/App/Public/Img/paper-grain.svg');
   --np-surface: var(--back-color3);
   --np-ink: var(--text-primary);
   --np-ink-inv: var(--text-secondary);
@@ -39,6 +40,7 @@
 
 [data-theme="dark"] {
   --np-paper: var(--body);
+  --np-paper-grain: url('/App/Public/Img/paper-grain-dark.svg');
   --np-surface: var(--back-color3);
   --np-ink: var(--text-primary);
   --np-ink-inv: var(--text-secondary);
@@ -75,8 +77,27 @@ body {
   font-family: var(--font);
   font-size: 20px;
   line-height: 1.6;
-  background-image: radial-gradient(color-mix(in srgb, var(--np-ink) 4%, transparent) 1px, transparent 0);
-  background-size: 20px 20px;
+  background-image: var(--np-paper-grain);
+  background-repeat: repeat;
+  background-size: 320px 320px;
+}
+
+/* Textura SVG continua de papel prensa sobre las superficies editoriales */
+.np-utility-bar,
+.np-seal-box,
+.np-breaking-bar,
+.np-plate,
+.np-card,
+.np-side-box,
+.np-side-box-tinted,
+.np-section-card,
+.np-comment-card,
+.np-article-body blockquote,
+.np-footer,
+.modal-overlay .np-sections-sheet {
+  background-image: var(--np-paper-grain);
+  background-repeat: repeat;
+  background-size: 320px 320px;
 }
 
 /* Utilidad de accesibilidad skip-to-content */
@@ -126,7 +147,7 @@ body {
 
 /* Barra superior de utilidad y masthead */
 .np-utility-bar {
-  background: var(--np-surface);
+  background-color: var(--np-surface);
   border-bottom: 1px solid var(--np-rule);
 }
 
@@ -190,7 +211,7 @@ body {
 
 .np-seal-box {
   border: 1px solid var(--np-rule);
-  background: var(--np-surface);
+  background-color: var(--np-surface);
   border-radius: 4px;
 }
 
@@ -251,7 +272,7 @@ body {
   width: min(460px, calc(100vw - 32px));
   max-height: calc(100vh - 40px);
   overflow-y: auto;
-  background: var(--np-paper);
+  background-color: var(--np-paper);
   color: var(--np-ink);
   border: 2px solid var(--np-ink);
   border-radius: 6px;
@@ -376,7 +397,7 @@ body {
 
 /* Cinta de última hora con transición mágica superpuesta (CLS = 0) */
 .np-breaking-bar {
-  background: var(--np-surface);
+  background-color: var(--np-surface);
   border: 1px solid var(--np-ink);
   align-items: center;
 }
@@ -532,7 +553,7 @@ body {
   margin-right: 0;
   padding: 10px;
   border: 1px solid var(--np-rule);
-  background: var(--np-surface);
+  background-color: var(--np-surface);
 }
 
 .np-plate-img {
@@ -638,7 +659,7 @@ body {
 
 .np-card {
   border: 1px solid var(--np-rule);
-  background: var(--np-paper);
+  background-color: var(--np-paper);
   padding: 18px;
   border-radius: 4px;
   height: 100%;
@@ -681,11 +702,11 @@ body {
 /* Sidebar y cajas de redacción */
 .np-side-box {
   border: 1px solid var(--np-rule);
-  background: var(--np-paper);
+  background-color: var(--np-paper);
 }
 
 .np-side-box-tinted {
-  background: var(--np-surface);
+  background-color: var(--np-surface);
 }
 
 .np-side-heading {
@@ -730,7 +751,7 @@ body {
 
 .np-section-card {
   border: 1px solid var(--np-rule);
-  background: var(--np-surface);
+  background-color: var(--np-surface);
   color: var(--np-ink);
   text-decoration: none;
   transition: border-color 160ms ease;
@@ -796,7 +817,7 @@ body {
 
 .np-comment-card {
   border: 1px solid var(--np-rule);
-  background: var(--np-surface);
+  background-color: var(--np-surface);
 }
 
 /* Lectura editorial (.post-content + bloques de código de alto contraste) */
@@ -888,7 +909,7 @@ body {
 
 .np-article-body blockquote {
   border-left: 4px solid var(--np-accent);
-  background: var(--np-surface);
+  background-color: var(--np-surface);
   padding: 18px 22px;
   margin: 28px 0;
   font-size: 21px;
@@ -1340,7 +1361,7 @@ button.ui-btn-primary:hover {
 
 /* Footer */
 .np-footer {
-  background: var(--np-surface);
+  background-color: var(--np-surface);
 }
 
 .np-footer-grid {
@@ -1520,6 +1541,21 @@ button.ui-btn-primary:hover {
 }
 
 @media print {
+  body,
+  .np-utility-bar,
+  .np-seal-box,
+  .np-breaking-bar,
+  .np-plate,
+  .np-card,
+  .np-side-box,
+  .np-side-box-tinted,
+  .np-section-card,
+  .np-comment-card,
+  .np-article-body blockquote,
+  .np-footer {
+    background-image: none !important;
+  }
+
   .np-utility-bar,
   .np-nav-bar,
   .np-share-strip,
