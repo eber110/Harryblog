@@ -10,10 +10,10 @@ $total = count($breaking);
   class="np-breaking-bar p14 br4 flex flex-row flex-column-sml center-between gap14 text-protected pt-slider pt-ink pt-origin-center"
   aria-label="<?= e(__("blog.breaking.label")) ?>"
   data-pt-autoplay="true"
-  data-pt-interval="5600"
-  data-pt-duration-in="1300"
+  data-pt-interval="6600"
+  data-pt-duration-in="1650"
   data-pt-duration-out="850"
-  data-pt-overlap="320"
+  data-pt-overlap="520"
 >
   <span class="np-breaking-tag flex flex-row center-center gap6 x18 bold600">
     <?= svg("Custom/feather-pointed", "x16") ?>
