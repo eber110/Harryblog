@@ -5,7 +5,7 @@
 $paginated = $paginated ?? ["data" => []];
 $articles = $paginated["data"] ?? [];
 ?>
-<section aria-labelledby="newsroom-heading">
+<section class="text-protected" aria-labelledby="newsroom-heading">
   <?php _part("Admin.Partes.barraRedaccion", [
     "activeAdmin" => "articles",
     "heading"     => __("blog.admin.articles_manage"),

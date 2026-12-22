@@ -6,7 +6,7 @@ use Base\Module\Session;
  * Pantalla de acceso a la Sala de Redacción (AuthModule).
  */
 ?>
-<section class="np-login-wrap mx-auto py32" aria-labelledby="login-heading">
+<section class="np-login-wrap mx-auto py32 text-protected" aria-labelledby="login-heading">
   <div class="np-side-box p32 br4">
     <div class="text-c pb20 mb24 np-border-bottom">
       <div class="flex flex-row center-center mb10"><?= svg("lock", "x28 color2") ?></div>

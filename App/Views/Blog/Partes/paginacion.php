@@ -18,7 +18,7 @@ $buildPageUrl = static function (int $p) use ($baseUrl, $queryExtra): string {
   return $baseUrl . "?" . http_build_query($params);
 };
 ?>
-<nav class="np-pagination flex flex-row center-between gap12 mt32 pt20" aria-label="Paginación">
+<nav class="np-pagination flex flex-row center-between gap12 mt32 pt20 text-protected" aria-label="Paginación">
   <?php if ($current > 1): ?>
     <a href="<?= eUrl($buildPageUrl($current - 1)) ?>" class="np-btn-secondary flex flex-row center-center gap8 x18">
       <?= svg("arrow-l-l", "x16") ?>

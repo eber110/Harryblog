@@ -10,7 +10,7 @@ $url = langUrl("/articulo/" . (string)($article["slug"] ?? ""));
 $catUrl = langUrl("/seccion/" . (string)($article["category_slug"] ?? ""));
 $pubDate = !empty($article["published_at"]) ? date("d/m/Y", strtotime((string)$article["published_at"])) : "";
 ?>
-<article class="np-card flex flex-column">
+<article class="np-card flex flex-column text-protected">
   <a href="<?= eUrl($url) ?>" class="np-card-media block overflow-hidden">
     <?= ViewOptimizerModule::lazyImage(
       (string)($article["cover_image"] ?? "/App/Public/Img/portada-programacion.webp"),

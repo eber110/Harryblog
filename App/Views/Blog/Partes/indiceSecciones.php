@@ -4,7 +4,7 @@
  */
 $categories = $categories ?? [];
 ?>
-<section class="np-sections-band mt48 pt32" aria-labelledby="sections-index-heading">
+<section class="np-sections-band mt48 pt32 text-protected" aria-labelledby="sections-index-heading">
   <div class="np-double-rule mb24" aria-hidden="true"></div>
 
   <div class="flex flex-row flex-column-sml center-between gap12 mb24">

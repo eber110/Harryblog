@@ -40,7 +40,7 @@ $statusOptions = [
 
 $defaultCategoryId = !empty($categoryOptions) ? (string)$categoryOptions[0]["value"] : "1";
 ?>
-<section aria-labelledby="newsroom-heading">
+<section class="text-protected" aria-labelledby="newsroom-heading">
   <?php _part("Admin.Partes.barraRedaccion", [
     "activeAdmin"    => "articles",
     "heading"        => $isEdit ? __("blog.admin.article_edit") : __("blog.admin.article_new"),

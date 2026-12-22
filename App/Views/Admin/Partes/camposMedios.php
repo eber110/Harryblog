@@ -12,7 +12,7 @@ $coverValue = (string)($coverValue ?? "/App/Public/Img/portada-programacion.webp
 $isFeatured = (bool)($isFeatured ?? false);
 $isBreaking = (bool)($isBreaking ?? false);
 ?>
-<div class="np-form-row-2 gap18">
+<div class="np-form-row-2 gap18 text-protected">
   <div class="flex flex-column gap10">
     <?= uiInput("tagsInput", [
       "name"          => "tags",
@@ -42,7 +42,7 @@ $isBreaking = (bool)($isBreaking ?? false);
   ]) ?>
 </div>
 
-<div class="np-form-row-2 gap18">
+<div class="np-form-row-2 gap18 text-protected">
   <?= uiInput("dropdown", [
     "name"          => "cover_preset",
     "label"         => __("blog.admin.form.cover_preset"),

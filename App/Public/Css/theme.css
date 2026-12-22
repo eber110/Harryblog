@@ -101,6 +101,13 @@ body {
   color: var(--np-muted);
 }
 
+/* Mantener selección normal en campos editables dentro de vistas .text-protected */
+.text-protected input,
+.text-protected textarea {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
 /* Filetes de imprenta */
 .np-double-rule {
   height: 6px;

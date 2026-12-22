@@ -23,7 +23,7 @@ $val = static function (string $key, mixed $default = "") use ($editTag): mixed 
   return is_array($editTag) && array_key_exists($key, $editTag) ? $editTag[$key] : $default;
 };
 ?>
-<section aria-labelledby="newsroom-heading">
+<section class="text-protected" aria-labelledby="newsroom-heading">
   <?php _part("Admin.Partes.barraRedaccion", [
     "activeAdmin" => "tags",
     "heading"     => __("blog.admin.tag_title"),

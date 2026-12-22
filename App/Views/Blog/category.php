@@ -6,7 +6,7 @@ $category = $category ?? [];
 $paginated = $paginated ?? ["data" => []];
 $articles = $paginated["data"] ?? [];
 ?>
-<div class="np-front-layout gap36">
+<div class="np-front-layout gap36 text-protected">
   <div class="np-front-main">
     <header class="np-section-banner pb24 mb28">
       <div class="flex flex-row center-start gap10 mb10">

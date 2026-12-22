@@ -10,7 +10,7 @@ $leadUrl = langUrl("/articulo/" . (string)($lead["slug"] ?? ""));
 $catUrl = langUrl("/seccion/" . (string)($lead["category_slug"] ?? "programacion"));
 $pubDate = !empty($lead["published_at"]) ? date("d/m/Y", strtotime((string)$lead["published_at"])) : date("d/m/Y");
 ?>
-<article class="np-lead-story pb32">
+<article class="np-lead-story pb32 text-protected">
   <div class="flex flex-row wrap center-between gap12 mb16">
     <div class="flex flex-row wrap center-start gap10">
       <span class="np-kicker-badge x18 bold600"><?= e(__("blog.home.lead_badge")) ?></span>

@@ -9,7 +9,7 @@ $subtitle = (string)($subtitle ?? "");
 $kicker = (string)($kicker ?? "");
 $showNewArticle = (bool)($showNewArticle ?? true);
 ?>
-<header class="np-admin-header pb24 mb28">
+<header class="np-admin-header pb24 mb28 text-protected">
   <div class="flex flex-row flex-column-sml center-between gap20 pb20">
     <div class="np-admin-title-block">
       <?php if ($kicker !== ""): ?>

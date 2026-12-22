@@ -24,7 +24,7 @@ $val = static function (string $key, mixed $default = "") use ($editCategory): m
   return is_array($editCategory) && array_key_exists($key, $editCategory) ? $editCategory[$key] : $default;
 };
 ?>
-<section aria-labelledby="newsroom-heading">
+<section class="text-protected" aria-labelledby="newsroom-heading">
   <?php _part("Admin.Partes.barraRedaccion", [
     "activeAdmin" => "categories",
     "heading"     => __("blog.admin.cat_title"),

@@ -9,7 +9,7 @@ $mostRead = $mostRead ?? [];
 $categories = $categories ?? [];
 $showNewsletter = (bool)($showNewsletter ?? true);
 ?>
-<div class="flex flex-column gap28">
+<div class="flex flex-column gap28 text-protected">
   <section class="np-side-box p24 br4" aria-labelledby="most-read-heading">
     <h2 id="most-read-heading" class="np-side-heading x22 bold600 pb12 mb18">
       <?= e(__("blog.sidebar.most_read")) ?>

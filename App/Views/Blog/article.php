@@ -15,7 +15,7 @@ $tags = $tags ?? [];
 $pubDate = !empty($article["published_at"]) ? date("d/m/Y", strtotime((string)$article["published_at"])) : "";
 $catUrl = langUrl("/seccion/" . (string)($article["category_slug"] ?? "programacion"));
 ?>
-<div class="np-front-layout gap36">
+<div class="np-front-layout gap36 text-protected">
   <article class="np-article-main">
     <div class="flex flex-row wrap center-between gap12 mb18 x18">
       <div class="flex flex-row wrap center-start gap10">

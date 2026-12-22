@@ -10,7 +10,7 @@ $article = $article ?? [];
 $comments = $comments ?? [];
 $formErrors = $formErrors ?? [];
 ?>
-<section id="debate-lectores" class="np-comments-section mt40 pt28" aria-labelledby="comments-heading">
+<section id="debate-lectores" class="np-comments-section mt40 pt28 text-protected" aria-labelledby="comments-heading">
   <div class="np-double-rule mb24" aria-hidden="true"></div>
 
   <div class="flex flex-row center-between gap12 mb24">

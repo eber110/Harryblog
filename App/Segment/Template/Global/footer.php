@@ -2,7 +2,7 @@
 
 $categories = $categories ?? [];
 ?>
-<footer class="np-footer w100 mt48">
+<footer class="np-footer w100 mt48 text-protected">
   <div class="container py40">
     <div class="np-double-rule mb28" aria-hidden="true"></div>
 

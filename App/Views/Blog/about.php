@@ -4,7 +4,7 @@
  */
 $editor = $editor ?? [];
 ?>
-<div class="np-front-layout gap36">
+<div class="np-front-layout gap36 text-protected">
   <article class="np-article-main">
     <span class="x18 bold600 color2"><?= e(__("blog.about.eyebrow")) ?></span>
     <h1 class="x38 bold600 mt8 mb16"><?= e(__("blog.about.heading")) ?></h1>

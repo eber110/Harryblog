@@ -9,7 +9,7 @@ $articleSlug = (string)($articleSlug ?? "");
 $sharesCount = (int)($sharesCount ?? 0);
 ?>
 <section
-  class="np-share-strip py18 my28"
+  class="np-share-strip py18 my28 text-protected"
   aria-labelledby="share-dispatch-heading"
   data-share-panel
   data-share-slug="<?= e($articleSlug) ?>"

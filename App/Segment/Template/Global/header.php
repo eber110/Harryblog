@@ -17,7 +17,7 @@ $daysEs = [
 ];
 $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . ($monthsEs[(int)date("n")] ?? date("F")) . " de " . date("Y");
 ?>
-<header class="np-header w100">
+<header class="np-header w100 text-protected">
   <div class="np-utility-bar">
     <div class="container flex flex-row center-between wrap gap12 py12">
       <div class="np-utility-meta flex flex-row center-start gap12 x18">

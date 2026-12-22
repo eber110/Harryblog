@@ -7,7 +7,7 @@ $breaking = array_values($breaking ?? []);
 $total = count($breaking);
 ?>
 <section
-  class="np-breaking-bar p14 br4 flex flex-row flex-column-sml center-between gap14"
+  class="np-breaking-bar p14 br4 flex flex-row flex-column-sml center-between gap14 text-protected"
   aria-label="<?= e(__("blog.breaking.label")) ?>"
   data-breaking-rotator
   data-breaking-interval="4800"

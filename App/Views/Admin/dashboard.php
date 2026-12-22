@@ -8,7 +8,7 @@ $subscribers = $subscribers ?? [];
 $mailDriver = (string)($mailDriver ?? "log");
 $testEmail = (string)($testEmail ?? AUTHOR_EMAIL);
 ?>
-<section aria-labelledby="newsroom-heading">
+<section class="text-protected" aria-labelledby="newsroom-heading">
   <?php _part("Admin.Partes.barraRedaccion", [
     "activeAdmin" => "dashboard",
     "kicker"      => (string)($user["name"] ?? AUTHOR_NAME) . " · " . (string)($user["email"] ?? AUTHOR_EMAIL),

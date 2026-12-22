@@ -10,7 +10,7 @@ $formErrors = $formErrors ?? [];
 $editorEmail = (string)($editorEmail ?? AUTHOR_EMAIL);
 $editorCity = (string)($editorCity ?? BLOG_EDITION_CITY);
 ?>
-<div class="np-front-layout gap36">
+<div class="np-front-layout gap36 text-protected">
   <section class="np-article-main" aria-labelledby="contact-heading">
     <span class="x18 bold600 color2"><?= e(__("blog.contact.eyebrow")) ?></span>
     <h1 id="contact-heading" class="x38 bold600 mt8 mb12"><?= e(__("blog.contact.heading")) ?></h1>

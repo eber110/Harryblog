@@ -18,7 +18,7 @@ foreach ($categories as $cat) {
   ];
 }
 ?>
-<section aria-labelledby="archive-heading">
+<section class="text-protected" aria-labelledby="archive-heading">
   <header class="np-section-banner pb24 mb28">
     <h1 id="archive-heading" class="x38 bold600 mb8"><?= e(__("blog.archive.heading")) ?></h1>
     <p class="x20 text-muted"><?= e(__("blog.archive.subtitle")) ?></p>

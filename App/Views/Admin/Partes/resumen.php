@@ -20,7 +20,7 @@ GraphicsModule::configStyle([
   "tooltip"        => true,
 ]);
 ?>
-<div class="flex flex-column gap28">
+<div class="flex flex-column gap28 text-protected">
   <div class="np-kpi-grid gap18">
     <div class="np-side-box p20 br4">
       <div class="x18 text-muted"><?= e(__("blog.admin.kpi_articles")) ?></div>
