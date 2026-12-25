@@ -66,6 +66,8 @@ DirectoryIndex index.php
 
 RewriteEngine On
 
+RewriteRule ^(Cache|Logs|Database|dist|backups|\.git|\.agents|vendor|Bootstrap|Base|Core|Resources|App/(Config|Controllers|Models|Views|Middleware|Providers|Segment|Lang|Route|Safety|errorViews|DatabaseComponent|Components|Database|Console|Requests))(/|$) - [F,L,NC]
+
 # Bloquear vectores de inyección de estado de progreso de sesión (CVE-2026-109619 / CVE-2026-115560)
 RewriteCond %{QUERY_STRING} PHP_SESSION_UPLOAD_PROGRESS [NC,OR]
 RewriteCond %{HTTP_COOKIE} PHP_SESSION_UPLOAD_PROGRESS [NC]
