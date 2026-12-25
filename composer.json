@@ -1,9 +1,9 @@
 {
     "name": "eber/harryblog",
-    "description": "El Profeta del C\u00f3digo \u2014 Blog editorial de programaci\u00f3n, videojuegos y nuevas tecnolog\u00edas sobre Eber Framework",
+    "description": "El Profeta del Código — Blog editorial de programación, videojuegos y nuevas tecnologías sobre Eber Framework",
     "authors": [
         {
-            "name": "Eber S\u00e1nchez Cornejo",
+            "name": "Eber Sánchez Cornejo",
             "email": "contacto@ebersanchez.cl"
         }
     ],
@@ -15,7 +15,7 @@
     "repositories": [
         {
             "type": "path",
-            "url": "C:/Users/eber/Proyectos/frame",
+            "url": "C:/Users/eber/Proyectos/Harryblog/vendor/eber/framework",
             "options": {
                 "symlink": false
             }
