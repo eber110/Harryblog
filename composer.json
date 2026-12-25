@@ -15,7 +15,7 @@
     "repositories": [
         {
             "type": "path",
-            "url": "C:/Users/eber/Proyectos/Harryblog/vendor/eber/framework",
+            "url": "C:/Users/eber/Proyectos/frame",
             "options": {
                 "symlink": false
             }
