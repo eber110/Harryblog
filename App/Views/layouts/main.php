@@ -20,6 +20,7 @@ $flashWarning = Session::getFlash("warning");
   class="container np-main pt36 pb56 page-transition pt-ink pt-origin-center pt-mobile-lite"
   data-pt-duration-in="1650"
   data-pt-duration-out="1100"
+  data-pt-overlay="true"
   data-pt-exclude="/redaccion,/es/redaccion,/en/redaccion,/admin"
 >
   <?php if (!empty($flashSuccess)): ?>

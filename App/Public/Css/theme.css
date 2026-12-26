@@ -8,7 +8,7 @@
 :root {
   --np-paper: var(--body);
   --np-paper-grain: url('/App/Public/Img/paper-grain.svg');
-  --np-grain-opacity: 0.18; /* Intensidad del granulado en modo claro (0 = apagado, 1 = máximo) */
+  --np-grain-opacity: 0.35; /* Intensidad del granulado en modo claro (0 = apagado, 1 = máximo) */
   --np-surface: var(--back-color3);
   --np-ink: var(--text-primary);
   --np-ink-inv: var(--text-secondary);
@@ -34,17 +34,17 @@
   --ui-focus-ring: var(--back-color2);
   --ui-placeholder-color: var(--text-inactive);
   --ui-secondary-text: var(--text-inactive);
-  --ui-font-size: 18px;
-  --ui-placeholder-size: 18px;
-  --ui-secondary-font-size: 18px;
-  --ui-radius: 4px;
-  --ui-touch-size: 48px;
+  --ui-font-size: 80px;
+  --ui-placeholder-size: 60px;
+  --ui-secondary-font-size: 60px;
+  --ui-radius: 20px;
+  --ui-touch-size: 80px;
 }
 
 [data-theme="dark"] {
   --np-paper: var(--body);
   --np-paper-grain: url('/App/Public/Img/paper-grain-dark.svg');
-  --np-grain-opacity: 0.18; /* Intensidad del granulado en modo oscuro (0 = apagado, 1 = máximo) */
+  --np-grain-opacity: 0.15; /* Intensidad del granulado en modo oscuro (0 = apagado, 1 = máximo) */
   --np-surface: var(--back-color3);
   --np-ink: var(--text-primary);
   --np-ink-inv: var(--text-secondary);
@@ -70,11 +70,11 @@
   --ui-focus-ring: var(--back-color2);
   --ui-placeholder-color: var(--text-inactive);
   --ui-secondary-text: var(--text-inactive);
-  --ui-font-size: 18px;
-  --ui-placeholder-size: 18px;
-  --ui-secondary-font-size: 18px;
-  --ui-radius: 4px;
-  --ui-touch-size: 48px;
+  --ui-font-size: 80px;
+  --ui-placeholder-size: 60px;
+  --ui-secondary-font-size: 60px;
+  --ui-radius: 20px;
+  --ui-touch-size: 80px;
 }
 
 body {
