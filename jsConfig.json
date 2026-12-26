@@ -24,7 +24,6 @@
         "datePicker.js",
         "drawer.js",
         "fileDropzone.js",
-        "floatingScroll.js",
         "hamburgerMenu.js",
         "hideNavigationPath.js",
         "imageGallery.js",
@@ -51,20 +50,22 @@
     ],
     "functions": {
         "defer": {
-            "initDarkMode": [],
+            "editorialShare": [],
             "codeBlock": [],
-            "textLimiter": [],
-            "tagsInput": [],
-            "passwordInput": [],
             "dropdown": [],
-            "switchInput": [],
+            "floatingScroll": [
+                "color6"
+            ],
+            "initDarkMode": [],
             "loadImgModern": [],
             "modal": [],
+            "pageTransition": [],
+            "passwordInput": [],
+            "tagsInput": [],
+            "textLimiter": [],
             "toUp": [
                 "back1 textc"
-            ],
-            "pageTransition": [],
-            "editorialShare": []
+            ]
         },
         "async": {}
     }

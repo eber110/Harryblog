@@ -33,11 +33,11 @@ $val = static function (string $key, mixed $default = "") use ($editTag): mixed 
   <div class="np-admin-split gap28">
     <div class="np-side-box p24 br4">
       <div class="flex flex-row center-between gap12 pb14 mb20 np-border-bottom">
-        <h2 class="x24 bold600">
+        <h2 class="np-panel-h2">
           <?= e($isEdit ? __("blog.admin.tag_edit") : __("blog.admin.tag_new")) ?>
         </h2>
         <?php if ($isEdit): ?>
-          <a href="<?= eUrl(langUrl("/redaccion/etiquetas")) ?>" class="np-inline-link x18">
+          <a href="<?= eUrl(langUrl("/redaccion/etiquetas")) ?>" class="np-inline-link text-size-sm">
             <?= e(__("blog.admin.cat_cancel_edit")) ?>
           </a>
         <?php endif; ?>
@@ -73,7 +73,7 @@ $val = static function (string $key, mixed $default = "") use ($editTag): mixed 
         ]) ?>
 
         <?php if (!empty($formErrors) && is_array($formErrors)): ?>
-          <ul class="np-field-errors x18" role="alert">
+          <ul class="np-field-errors text-size-sm" role="alert">
             <?php foreach ($formErrors as $errList): ?>
               <?php foreach ((array)$errList as $errMsg): ?>
                 <li><?= e((string)$errMsg) ?></li>
@@ -107,23 +107,23 @@ $val = static function (string $key, mixed $default = "") use ($editTag): mixed 
             <?php foreach ($tags as $t): ?>
               <tr>
                 <td>
-                  <a href="<?= eUrl(langUrl("/archivo") . "?q=" . rawurlencode((string)$t["name"])) ?>" class="np-tag-chip x18 bold600">
+                  <a href="<?= eUrl(langUrl("/archivo") . "?q=" . rawurlencode((string)$t["name"])) ?>" class="np-tag-chip text-size-sm bold500">
                     #<?= e((string)$t["name"]) ?>
                   </a>
                   <?php if (!empty($t["description"])): ?>
-                    <div class="x18 text-muted mt4"><?= e((string)$t["description"]) ?></div>
+                    <div class="text-size-sm text-muted mt4"><?= e((string)$t["description"]) ?></div>
                   <?php endif; ?>
                 </td>
-                <td class="text-r x18 tabular-nums"><?= e((string)(int)($t["usage_count"] ?? 0)) ?></td>
+                <td class="text-r text-size-sm tabular-nums"><?= e((string)(int)($t["usage_count"] ?? 0)) ?></td>
                 <td class="text-r">
                   <div class="flex flex-row center-end gap8">
-                    <a href="<?= eUrl(langUrl("/redaccion/etiquetas/" . (int)$t["id"] . "/editar")) ?>" class="np-util-btn flex flex-row center-center gap6 x18" aria-label="<?= e(__("global.edit")) ?>">
+                    <a href="<?= eUrl(langUrl("/redaccion/etiquetas/" . (int)$t["id"] . "/editar")) ?>" class="np-util-btn flex flex-row center-center gap6 text-size-sm" aria-label="<?= e(__("global.edit")) ?>">
                       <?= svg("edit", "x16") ?>
                       <span><?= e(__("global.edit")) ?></span>
                     </a>
                     <form action="<?= eUrl(langUrl("/redaccion/etiquetas/" . (int)$t["id"] . "/eliminar")) ?>" method="POST" class="inline" data-confirm="<?= e(__("blog.admin.tag_delete_confirm")) ?>">
                       <?= csrf_field() ?>
-                      <button type="submit" class="np-util-btn np-btn-danger flex flex-row center-center gap6 x18" aria-label="<?= e(__("global.delete")) ?>">
+                      <button type="submit" class="np-util-btn np-btn-danger flex flex-row center-center gap6 text-size-sm" aria-label="<?= e(__("global.delete")) ?>">
                         <?= svg("trash", "x16") ?>
                       </button>
                     </form>
@@ -134,7 +134,7 @@ $val = static function (string $key, mixed $default = "") use ($editTag): mixed 
           </tbody>
         </table>
       <?php else: ?>
-        <p class="x20 text-muted"><?= e(__("blog.admin.tag_empty")) ?></p>
+        <p class="text-size-base text-muted"><?= e(__("blog.admin.tag_empty")) ?></p>
       <?php endif; ?>
     </div>
   </div>

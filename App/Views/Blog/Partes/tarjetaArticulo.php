@@ -23,25 +23,25 @@ $pubDate = !empty($article["published_at"]) ? date("d/m/Y", strtotime((string)$a
   </a>
 
   <div class="np-article-body-wrap flex flex-column gap12 pt16">
-    <div class="np-card-meta-row flex flex-row wrap center-between gap8 x18">
-      <a href="<?= eUrl($catUrl) ?>" class="np-card-cat flex flex-row center-start gap6 bold600">
+    <div class="np-card-meta-row flex flex-row wrap center-between gap8 text-size-sm">
+      <a href="<?= eUrl($catUrl) ?>" class="np-card-cat flex flex-row center-start gap6 bold500">
         <?= svg((string)($article["category_icon"] ?? "Custom/newspaper"), "x16 color2") ?>
         <span><?= e((string)($article["category_name"] ?? "")) ?></span>
       </a>
       <time class="np-card-date text-muted tabular-nums" datetime="<?= e((string)($article["published_at"] ?? "")) ?>"><?= e($pubDate) ?></time>
     </div>
 
-    <h3 class="np-card-title x22 bold600">
+    <h3 class="np-card-title">
       <a href="<?= eUrl($url) ?>" class="np-headline-link">
         <?= e((string)($article["title"] ?? "")) ?>
       </a>
     </h3>
 
-    <p class="x20 text-muted line-h15 line-clamp-3">
+    <p class="text-size-base text-muted line-h15 line-clamp-3">
       <?= e((string)($article["excerpt"] ?? "")) ?>
     </p>
 
-    <div class="np-article-foot flex flex-row wrap center-between gap8 pt12 mt-auto x18 text-muted tabular-nums">
+    <div class="np-article-foot flex flex-row wrap center-between gap8 pt12 mt-auto text-size-sm text-muted tabular-nums">
       <span class="np-meta-item"><?= e(__("blog.article.reading_time", ["minutes" => (int)($article["reading_minutes"] ?? 5)])) ?></span>
       <span class="flex flex-row center-end gap12">
         <span class="np-meta-item flex flex-row center-center gap4"><?= svg("eye", "x16") ?><span><?= e(number_format((int)($article["views_count"] ?? 0), 0, ",", ".")) ?></span></span>

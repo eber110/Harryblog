@@ -26,29 +26,29 @@ $articles = $paginated["data"] ?? [];
         <?php foreach ($articles as $art): ?>
           <tr>
             <td>
-              <a href="<?= eUrl(langUrl("/articulo/" . (string)$art["slug"])) ?>" class="np-headline-link bold600 x20">
+              <a href="<?= eUrl(langUrl("/articulo/" . (string)$art["slug"])) ?>" class="np-headline-link bold500 text-size-base">
                 <?= e((string)$art["title"]) ?>
               </a>
-              <div class="x18 text-muted tabular-nums mt4"><?= e((string)$art["edition_number"]) ?></div>
+              <div class="text-size-sm text-muted tabular-nums mt4"><?= e((string)$art["edition_number"]) ?></div>
             </td>
-            <td class="x18"><?= e((string)($art["category_name"] ?? "")) ?></td>
+            <td class="text-size-sm"><?= e((string)($art["category_name"] ?? "")) ?></td>
             <td>
-              <span class="np-status-pill x18 <?= (string)$art["status"] === "published" ? "is-published" : "is-draft" ?>">
+              <span class="np-status-pill text-size-sm <?= (string)$art["status"] === "published" ? "is-published" : "is-draft" ?>">
                 <?= e((string)$art["status"] === "published" ? __("blog.admin.status_published") : __("blog.admin.status_draft")) ?>
               </span>
             </td>
-            <td class="text-r x18 tabular-nums">
+            <td class="text-r text-size-sm tabular-nums">
               <?= e(number_format((int)$art["views_count"], 0, ",", ".")) ?> / <?= e(number_format((int)$art["shares_count"], 0, ",", ".")) ?>
             </td>
             <td class="text-r">
               <div class="flex flex-row center-end gap8">
-                <a href="<?= eUrl(langUrl("/redaccion/articulos/" . (int)$art["id"] . "/editar")) ?>" class="np-util-btn flex flex-row center-center gap6 x18" aria-label="<?= e(__("global.edit")) ?>">
+                <a href="<?= eUrl(langUrl("/redaccion/articulos/" . (int)$art["id"] . "/editar")) ?>" class="np-util-btn flex flex-row center-center gap6 text-size-sm" aria-label="<?= e(__("global.edit")) ?>">
                   <?= svg("edit", "x16") ?>
                   <span><?= e(__("global.edit")) ?></span>
                 </a>
                 <form action="<?= eUrl(langUrl("/redaccion/articulos/" . (int)$art["id"] . "/eliminar")) ?>" method="POST" class="inline" data-confirm="<?= e(__("blog.admin.delete_confirm")) ?>">
                   <?= csrf_field() ?>
-                  <button type="submit" class="np-util-btn np-btn-danger flex flex-row center-center gap6 x18" aria-label="<?= e(__("global.delete")) ?>">
+                  <button type="submit" class="np-util-btn np-btn-danger flex flex-row center-center gap6 text-size-sm" aria-label="<?= e(__("global.delete")) ?>">
                     <?= svg("trash", "x16") ?>
                   </button>
                 </form>

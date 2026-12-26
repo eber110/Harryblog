@@ -12,9 +12,9 @@ $editorCity = (string)($editorCity ?? BLOG_EDITION_CITY);
 ?>
 <div class="np-front-layout gap36 text-protected">
   <section class="np-article-main" aria-labelledby="contact-heading">
-    <span class="x18 bold600 color2"><?= e(__("blog.contact.eyebrow")) ?></span>
-    <h1 id="contact-heading" class="x38 bold600 mt8 mb12"><?= e(__("blog.contact.heading")) ?></h1>
-    <p class="x20 text-muted line-h15 mb28"><?= e(__("blog.contact.subtitle")) ?></p>
+    <span class="text-size-sm bold500 color2"><?= e(__("blog.contact.eyebrow")) ?></span>
+    <h1 id="contact-heading" class="np-page-h1 mt8 mb12"><?= e(__("blog.contact.heading")) ?></h1>
+    <p class="text-size-base text-muted line-h15 mb28"><?= e(__("blog.contact.subtitle")) ?></p>
 
     <div class="np-side-box p28 br4">
       <form action="<?= eUrl(langUrl("/contacto")) ?>" method="POST" class="flex flex-column gap20">
@@ -63,7 +63,7 @@ $editorCity = (string)($editorCity ?? BLOG_EDITION_CITY);
         ]) ?>
 
         <?php if (!empty($formErrors) && is_array($formErrors)): ?>
-          <ul class="np-field-errors x18" role="alert">
+          <ul class="np-field-errors text-size-sm" role="alert">
             <?php foreach ($formErrors as $errList): ?>
               <?php foreach ((array)$errList as $errMsg): ?>
                 <li><?= e((string)$errMsg) ?></li>
@@ -86,21 +86,21 @@ $editorCity = (string)($editorCity ?? BLOG_EDITION_CITY);
 
   <aside class="np-front-sidebar" aria-label="<?= e(__("blog.contact.eyebrow")) ?>">
     <div class="np-side-box np-side-box-tinted p24 br4 flex flex-column gap18">
-      <h2 class="np-side-heading x22 bold600 pb12"><?= e(AUTHOR_NAME) ?></h2>
+      <h2 class="np-side-heading np-side-h2 pb12"><?= e(AUTHOR_NAME) ?></h2>
 
       <div>
-        <div class="x18 bold600 text-muted"><?= e(__("blog.contact.direct_mail_label")) ?></div>
-        <a href="mailto:<?= e($editorEmail) ?>" class="np-inline-link x20 bold600"><?= e($editorEmail) ?></a>
+        <div class="text-size-sm bold500 text-muted"><?= e(__("blog.contact.direct_mail_label")) ?></div>
+        <a href="mailto:<?= e($editorEmail) ?>" class="np-inline-link text-size-base bold500"><?= e($editorEmail) ?></a>
       </div>
 
       <div>
-        <div class="x18 bold600 text-muted"><?= e(__("blog.contact.city_label")) ?></div>
-        <div class="x20"><?= e($editorCity) ?></div>
+        <div class="text-size-sm bold500 text-muted"><?= e(__("blog.contact.city_label")) ?></div>
+        <div class="text-size-base"><?= e($editorCity) ?></div>
       </div>
 
       <div>
-        <div class="x18 bold600 text-muted"><?= e(__("blog.contact.response_label")) ?></div>
-        <div class="x20"><?= e($editorCity !== "" ? __("blog.contact.response_value") : "") ?></div>
+        <div class="text-size-sm bold500 text-muted"><?= e(__("blog.contact.response_label")) ?></div>
+        <div class="text-size-base"><?= e($editorCity !== "" ? __("blog.contact.response_value") : "") ?></div>
       </div>
     </div>
   </aside>

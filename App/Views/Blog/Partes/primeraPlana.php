@@ -13,13 +13,13 @@ $pubDate = !empty($lead["published_at"]) ? date("d/m/Y", strtotime((string)$lead
 <article class="np-lead-story pb32 text-protected">
   <div class="flex flex-row wrap center-between gap12 mb16">
     <div class="flex flex-row wrap center-start gap10">
-      <span class="np-kicker-badge x18 bold600"><?= e(__("blog.home.lead_badge")) ?></span>
-      <a href="<?= eUrl($catUrl) ?>" class="np-section-pill x18 flex flex-row center-center gap6">
+      <span class="np-kicker-badge text-size-sm bold500"><?= e(__("blog.home.lead_badge")) ?></span>
+      <a href="<?= eUrl($catUrl) ?>" class="np-section-pill text-size-sm flex flex-row center-center gap6">
         <?= svg((string)($lead["category_icon"] ?? "Custom/newspaper"), "x16 color2") ?>
         <span><?= e((string)($lead["category_name"] ?? "")) ?></span>
       </a>
     </div>
-    <span class="x18 text-muted tabular-nums"><?= e((string)($lead["edition_number"] ?? "ED. N° 104")) ?> · <?= e($pubDate) ?></span>
+    <span class="text-size-sm text-muted tabular-nums"><?= e((string)($lead["edition_number"] ?? "ED. N° 104")) ?> · <?= e($pubDate) ?></span>
   </div>
 
   <h1 class="np-lead-headline mb14">
@@ -28,7 +28,7 @@ $pubDate = !empty($lead["published_at"]) ? date("d/m/Y", strtotime((string)$lead
     </a>
   </h1>
 
-  <p class="np-lead-subtitle x22 mb24">
+  <p class="np-lead-subtitle text-size-lg mb24">
     <?= e((string)($lead["subtitle"] ?? "")) ?>
   </p>
 
@@ -44,27 +44,27 @@ $pubDate = !empty($lead["published_at"]) ? date("d/m/Y", strtotime((string)$lead
       ) ?>
     </a>
     <?php if (!empty($lead["cover_caption"])): ?>
-      <figcaption class="np-plate-caption x18 text-muted pt10">
+      <figcaption class="np-plate-caption text-size-sm text-muted pt10">
         <?= e((string)$lead["cover_caption"]) ?>
       </figcaption>
     <?php endif; ?>
   </figure>
 
   <div class="np-lead-columns mb24">
-    <p class="np-dropcap x20 line-h15">
+    <p class="np-dropcap text-size-base line-h15">
       <?= e((string)($lead["excerpt"] ?? "")) ?>
     </p>
   </div>
 
   <div class="np-story-meta flex flex-row flex-column-sml center-between gap16 pt16 pb16">
-    <div class="np-meta-group flex flex-row wrap center-start gap16 x18 text-muted tabular-nums">
-      <span class="np-meta-item bold600"><?= e(__("blog.article.byline", ["author" => (string)($lead["author_name"] ?: AUTHOR_NAME)])) ?></span>
+    <div class="np-meta-group flex flex-row wrap center-start gap16 text-size-sm text-muted tabular-nums">
+      <span class="np-meta-item bold500"><?= e(__("blog.article.byline", ["author" => (string)($lead["author_name"] ?: AUTHOR_NAME)])) ?></span>
       <span class="np-meta-item flex flex-row center-start gap6"><?= svg("clock", "x16") ?><span><?= e(__("blog.article.reading_time", ["minutes" => (int)($lead["reading_minutes"] ?? 5)])) ?></span></span>
       <span class="np-meta-item flex flex-row center-start gap6"><?= svg("eye", "x16") ?><span><?= e(__("blog.article.views_label", ["count" => number_format((int)($lead["views_count"] ?? 0), 0, ",", ".")])) ?></span></span>
       <span class="np-meta-item flex flex-row center-start gap6"><?= svg("share-node", "x16") ?><span><?= e(__("blog.article.shares_label", ["count" => number_format((int)($lead["shares_count"] ?? 0), 0, ",", ".")])) ?></span></span>
     </div>
 
-    <a href="<?= eUrl($leadUrl) ?>" class="np-btn-primary flex flex-row center-center gap8 x18">
+    <a href="<?= eUrl($leadUrl) ?>" class="np-btn-primary flex flex-row center-center gap8 text-size-sm">
       <span><?= e(__("blog.home.read_full_article")) ?></span>
       <?= svg("arrow-r-l", "x16") ?>
     </a>

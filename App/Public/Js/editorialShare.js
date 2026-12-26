@@ -102,10 +102,27 @@ function initConfirmForms() {
     if (form.dataset.npConfirmBound === "1") return;
     form.dataset.npConfirmBound = "1";
 
-    form.addEventListener("submit", (event) => {
+    form.addEventListener("submit", async (event) => {
+      if (form.dataset.npConfirmed === "1") {
+        delete form.dataset.npConfirmed;
+        return;
+      }
+      event.preventDefault();
       const msg = form.getAttribute("data-confirm") || "¿Confirmar acción?";
-      if (!window.confirm(msg)) {
-        event.preventDefault();
+      const accepted = typeof window.confirmDialog === "function"
+        ? await window.confirmDialog({
+          message: msg,
+          danger: true,
+          closeOnBackdrop: false,
+        })
+        : false;
+      if (accepted) {
+        form.dataset.npConfirmed = "1";
+        if (typeof form.requestSubmit === "function") {
+          form.requestSubmit();
+        } else {
+          form.submit();
+        }
       }
     });
   });

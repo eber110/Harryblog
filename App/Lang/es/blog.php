@@ -40,7 +40,10 @@ return [
   ],
 
   'breaking' => [
-    'label' => 'Última hora en redacción',
+    'label'         => 'Última hora en redacción',
+    'controls_aria' => 'Controles de última hora',
+    'prev_aria'     => 'Noticia anterior',
+    'next_aria'     => 'Siguiente noticia',
   ],
 
   'home' => [
@@ -138,6 +141,7 @@ return [
     'page_prev'         => 'Página anterior',
     'page_next'         => 'Página siguiente',
     'page_indicator'    => 'Página :current de :last',
+    'pagination_aria'   => 'Paginación',
   ],
 
   'category' => [
@@ -201,6 +205,10 @@ return [
   'mail' => [
     'contact_subject'   => '[El Profeta del Código] Nueva carta: :subject',
     'welcome_subject'   => 'Bienvenido a El Profeta del Código — Edición Digital',
+    'welcome_greeting'  => 'Hola :name,',
+    'welcome_confirmed' => 'Tu suscripción a la edición digital de :brand, dirigida por :author, quedó confirmada.',
+    'welcome_body'      => 'Recibirás nuestros nuevos despachos sobre programación, desarrollo de videojuegos y nuevas tecnologías de software.',
+    'welcome_cta'       => 'Leer Primera Plana',
     'test_subject'      => '[Prueba de Correo] El Profeta del Código operativo',
     'test_intro'        => 'Este es un correo de verificación enviado desde el panel de Redacción de El Profeta del Código hacia la cuenta de pruebas configurada.',
     'footer_note'       => 'Enviado automáticamente por MailServiceModule de Eber Framework — El Profeta del Código.',

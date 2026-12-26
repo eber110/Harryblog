@@ -40,7 +40,10 @@ return [
   ],
 
   'breaking' => [
-    'label' => 'Latest from the newsroom',
+    'label'         => 'Latest from the newsroom',
+    'controls_aria' => 'Breaking news controls',
+    'prev_aria'     => 'Previous dispatch',
+    'next_aria'     => 'Next dispatch',
   ],
 
   'home' => [
@@ -138,6 +141,7 @@ return [
     'page_prev'         => 'Previous page',
     'page_next'         => 'Next page',
     'page_indicator'    => 'Page :current of :last',
+    'pagination_aria'   => 'Pagination',
   ],
 
   'category' => [
@@ -201,6 +205,10 @@ return [
   'mail' => [
     'contact_subject'   => '[El Profeta del Código] New letter: :subject',
     'welcome_subject'   => 'Welcome to El Profeta del Código — Digital Edition',
+    'welcome_greeting'  => 'Hello :name,',
+    'welcome_confirmed' => 'Your subscription to the digital edition of :brand, edited by :author, is now confirmed.',
+    'welcome_body'      => 'You will receive our latest dispatches on programming, video game development, and emerging software technologies.',
+    'welcome_cta'       => 'Read Front Page',
     'test_subject'      => '[Mail Test] El Profeta del Código operational',
     'test_intro'        => 'This is a verification email sent from the El Profeta del Código newsroom panel to the configured testing account.',
     'footer_note'       => 'Automatically sent by Eber Framework MailServiceModule — El Profeta del Código.',

@@ -23,29 +23,29 @@ GraphicsModule::configStyle([
 <div class="flex flex-column gap28 text-protected">
   <div class="np-kpi-grid gap18">
     <div class="np-side-box p20 br4">
-      <div class="x18 text-muted"><?= e(__("blog.admin.kpi_articles")) ?></div>
-      <div class="x32 bold600 mt8 tabular-nums"><?= e((string)(int)($stats["total"] ?? 0)) ?></div>
+      <div class="text-size-sm text-muted"><?= e(__("blog.admin.kpi_articles")) ?></div>
+      <div class="np-kpi-value mt8 tabular-nums"><?= e((string)(int)($stats["total"] ?? 0)) ?></div>
     </div>
     <div class="np-side-box p20 br4">
-      <div class="x18 text-muted"><?= e(__("blog.admin.kpi_views")) ?></div>
-      <div class="x32 bold600 mt8 tabular-nums"><?= e(number_format((int)($stats["total_views"] ?? 0), 0, ",", ".")) ?></div>
+      <div class="text-size-sm text-muted"><?= e(__("blog.admin.kpi_views")) ?></div>
+      <div class="np-kpi-value mt8 tabular-nums"><?= e(number_format((int)($stats["total_views"] ?? 0), 0, ",", ".")) ?></div>
     </div>
     <div class="np-side-box p20 br4">
-      <div class="x18 text-muted"><?= e(__("blog.admin.kpi_shares")) ?></div>
-      <div class="x32 bold600 mt8 tabular-nums"><?= e(number_format((int)($stats["total_shares"] ?? 0), 0, ",", ".")) ?></div>
+      <div class="text-size-sm text-muted"><?= e(__("blog.admin.kpi_shares")) ?></div>
+      <div class="np-kpi-value mt8 tabular-nums"><?= e(number_format((int)($stats["total_shares"] ?? 0), 0, ",", ".")) ?></div>
     </div>
     <div class="np-side-box p20 br4">
-      <div class="x18 text-muted"><?= e(__("blog.admin.kpi_subscribers")) ?></div>
-      <div class="x32 bold600 mt8 tabular-nums"><?= e((string)$subsCount) ?></div>
+      <div class="text-size-sm text-muted"><?= e(__("blog.admin.kpi_subscribers")) ?></div>
+      <div class="np-kpi-value mt8 tabular-nums"><?= e((string)$subsCount) ?></div>
     </div>
     <div class="np-side-box p20 br4">
-      <div class="x18 text-muted"><?= e(__("blog.admin.kpi_messages")) ?></div>
-      <div class="x32 bold600 mt8 tabular-nums"><?= e((string)$messagesCount) ?></div>
+      <div class="text-size-sm text-muted"><?= e(__("blog.admin.kpi_messages")) ?></div>
+      <div class="np-kpi-value mt8 tabular-nums"><?= e((string)$messagesCount) ?></div>
     </div>
   </div>
 
   <div class="np-side-box p24 br4">
-    <h2 class="np-side-heading np-icon-heading x22 bold600 pb12 mb20 flex flex-row center-start gap10">
+    <h2 class="np-side-heading np-icon-heading np-side-h2 pb12 mb20 flex flex-row center-start gap10">
       <?= svg("chart-column-solid", "x20 color2") ?>
       <span><?= e(__("blog.admin.chart_views_title")) ?></span>
     </h2>

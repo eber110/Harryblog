@@ -20,7 +20,7 @@ $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . (
 <header class="np-header w100 text-protected">
   <div class="np-utility-bar">
     <div class="container flex flex-row center-between wrap gap12 pt12 pb12">
-      <div class="np-utility-meta flex flex-row center-start gap10 x18">
+      <div class="np-utility-meta flex flex-row center-start gap10 text-size-sm">
         <span class="np-meta-item flex flex-row center-start gap8">
           <?= svg("Custom/newspaper", "x16 color2") ?>
           <span><?= e(__("blog.brand.edition_banner")) ?></span>
@@ -30,7 +30,7 @@ $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . (
       </div>
 
       <div class="np-utility-actions flex flex-row center-end gap10">
-        <a href="<?= eUrl(langUrl("/archivo")) ?>" class="np-util-btn flex flex-row center-center gap8 x18" aria-label="<?= e(__("blog.nav.search_trigger")) ?>">
+        <a href="<?= eUrl(langUrl("/archivo")) ?>" class="np-util-btn flex flex-row center-center gap8 text-size-sm" aria-label="<?= e(__("blog.nav.search_trigger")) ?>">
           <?= svg("Custom/magnifying-glass", "x16") ?>
           <span class="no-phone"><?= e(__("blog.nav.search_trigger")) ?></span>
         </a>
@@ -40,7 +40,7 @@ $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . (
           <span class="np-icon-moon"><?= svg("moon", "x18") ?></span>
         </button>
 
-        <a href="<?= eUrl(langUrl($isLogged ? "/redaccion" : "/redaccion/acceso")) ?>" class="np-util-btn flex flex-row center-center gap8 x18" data-no-transition>
+        <a href="<?= eUrl(langUrl($isLogged ? "/redaccion" : "/redaccion/acceso")) ?>" class="np-util-btn flex flex-row center-center gap8 text-size-sm" aria-label="<?= e(__("blog.nav.newsroom")) ?>" data-no-transition>
           <?= svg($isLogged ? "file-pen" : "lock", "x16") ?>
           <span class="no-phone"><?= e(__("blog.nav.newsroom")) ?></span>
         </a>
@@ -52,8 +52,8 @@ $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . (
     <div class="np-masthead-grid">
       <div class="np-masthead-side np-masthead-left no-phone">
         <div class="np-seal-box p14">
-          <div class="x18 bold600 tabular-nums"><?= e(__("blog.brand.volume_prefix")) ?><?= e(date("Y")) ?></div>
-          <div class="x18 text-muted mt4"><?= e(__("blog.brand.price_tag")) ?></div>
+          <div class="text-size-sm bold500 tabular-nums"><?= e(__("blog.brand.volume_prefix")) ?><?= e(date("Y")) ?></div>
+          <div class="text-size-sm text-muted mt4"><?= e(__("blog.brand.price_tag")) ?></div>
         </div>
       </div>
 
@@ -61,13 +61,13 @@ $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . (
         <a href="<?= eUrl(langUrl("/")) ?>" class="np-masthead-link">
           <span class="np-masthead-title fontMasthead"><?= e(__("blog.brand.name")) ?></span>
         </a>
-        <p class="np-masthead-tagline x20 mt14"><?= e(__("blog.brand.tagline")) ?></p>
+        <p class="np-masthead-tagline text-size-base mt14"><?= e(__("blog.brand.tagline")) ?></p>
       </div>
 
       <div class="np-masthead-side np-masthead-right no-phone">
         <div class="np-seal-box p14 text-r">
-          <div class="x18 bold600"><?= e(AUTHOR_SHORT) ?></div>
-          <div class="x18 text-muted mt4"><?= e(BLOG_EDITION_CITY) ?></div>
+          <div class="text-size-sm bold500"><?= e(AUTHOR_SHORT) ?></div>
+          <div class="text-size-sm text-muted mt4"><?= e(BLOG_EDITION_CITY) ?></div>
         </div>
       </div>
     </div>
@@ -78,7 +78,7 @@ $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . (
       <button
         type="button"
         id="np-mobile-menu-btn"
-        class="np-mobile-toggle modal-btn animated flex flex-row center-center gap10 x18 w100"
+        class="np-mobile-toggle modal-btn animated flex flex-row center-center gap10 text-size-sm w100"
         aria-label="<?= e(__("blog.nav.open_menu")) ?>"
       >
         <?= svg("bars", "x20 color2") ?>
@@ -89,8 +89,8 @@ $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . (
         <div class="np-sections-sheet p24 br4">
           <div class="np-sheet-head flex flex-row center-between gap12 pb14">
             <div>
-              <div class="fontMasthead x26 np-sheet-brand"><?= e(__("blog.brand.name")) ?></div>
-              <h2 class="x18 text-muted mt4"><?= e(__("blog.home.sections_heading")) ?></h2>
+              <div class="fontMasthead np-sheet-brand"><?= e(__("blog.brand.name")) ?></div>
+              <h2 class="text-size-sm text-muted mt4"><?= e(__("blog.home.sections_heading")) ?></h2>
             </div>
             <button
               type="button"
@@ -123,7 +123,7 @@ $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . (
                       <?= svg((string)($cat["icon"] ?? "Custom/newspaper"), "x18 color2") ?>
                       <span><?= e((string)($cat["name"] ?? "")) ?></span>
                     </span>
-                    <span class="x18 text-muted tabular-nums"><?= e((string)($cat["edition_code"] ?? "")) ?></span>
+                    <span class="text-size-sm text-muted tabular-nums"><?= e((string)($cat["edition_code"] ?? "")) ?></span>
                   </a>
                 </li>
               <?php endforeach; ?>
@@ -158,9 +158,9 @@ $editionDate = ($daysEs[date("l")] ?? date("l")) . ", " . date("j") . " de " . (
           </nav>
 
           <div class="np-single-rule mt16 mb16" aria-hidden="true"></div>
-          <div class="np-sheet-footer flex flex-row wrap center-between gap10 x18 text-muted">
+          <div class="np-sheet-footer flex flex-row wrap center-between gap10 text-size-sm text-muted">
             <span><?= e(AUTHOR_SHORT) ?> · <?= e(BLOG_EDITION_CITY) ?></span>
-            <a href="<?= eUrl(langUrl($isLogged ? "/redaccion" : "/redaccion/acceso")) ?>" class="np-inline-link np-sheet-footer-link bold600">
+            <a href="<?= eUrl(langUrl($isLogged ? "/redaccion" : "/redaccion/acceso")) ?>" class="np-inline-link np-sheet-footer-link bold500">
               <?= e(__("blog.nav.newsroom")) ?>
             </a>
           </div>

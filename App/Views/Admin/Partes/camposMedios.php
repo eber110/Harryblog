@@ -24,9 +24,9 @@ $isBreaking = (bool)($isBreaking ?? false);
 
     <?php if (!empty($allTags)): ?>
       <div class="np-quick-tags flex flex-row wrap center-start gap8" data-quick-tags-bar>
-        <span class="x18 text-muted w100"><?= e(__("blog.admin.tag_quick_add")) ?></span>
+        <span class="text-size-sm text-muted w100"><?= e(__("blog.admin.tag_quick_add")) ?></span>
         <?php foreach (array_slice($allTags, 0, 12) as $tagItem): ?>
-          <button type="button" class="np-quick-tag-btn x18" data-quick-tag="<?= e((string)$tagItem["name"]) ?>">
+          <button type="button" class="np-quick-tag-btn text-size-sm" data-quick-tag="<?= e((string)$tagItem["name"]) ?>">
             + <?= e((string)$tagItem["name"]) ?>
           </button>
         <?php endforeach; ?>

@@ -20,8 +20,8 @@ foreach ($categories as $cat) {
 ?>
 <section class="text-protected" aria-labelledby="archive-heading">
   <header class="np-section-banner pb24 mb28">
-    <h1 id="archive-heading" class="x38 bold600 mb8"><?= e(__("blog.archive.heading")) ?></h1>
-    <p class="x20 text-muted"><?= e(__("blog.archive.subtitle")) ?></p>
+    <h1 id="archive-heading" class="np-page-h1 mb8"><?= e(__("blog.archive.heading")) ?></h1>
+    <p class="text-size-base text-muted"><?= e(__("blog.archive.subtitle")) ?></p>
   </header>
 
   <form action="<?= eUrl(langUrl("/archivo")) ?>" method="GET" class="np-side-box p24 br4 mb28">
@@ -46,12 +46,12 @@ foreach ($categories as $cat) {
       ]) ?>
 
       <div class="flex flex-row center-start gap10 np-archive-actions">
-        <button type="submit" class="np-btn-primary flex flex-row center-center gap8 x18">
+        <button type="submit" class="np-btn-primary flex flex-row center-center gap8 text-size-sm">
           <?= svg("Custom/magnifying-glass", "x16") ?>
           <span><?= e(__("blog.archive.search_btn")) ?></span>
         </button>
         <?php if ($searchQuery !== "" || $activeSection !== ""): ?>
-          <a href="<?= eUrl(langUrl("/archivo")) ?>" class="np-btn-secondary x18">
+          <a href="<?= eUrl(langUrl("/archivo")) ?>" class="np-btn-secondary text-size-sm">
             <?= e(__("blog.archive.clear_filters")) ?>
           </a>
         <?php endif; ?>
@@ -60,7 +60,7 @@ foreach ($categories as $cat) {
   </form>
 
   <?php if ((int)($paginated["total"] ?? 0) > 0): ?>
-    <p class="x18 text-muted mb20 tabular-nums">
+    <p class="text-size-sm text-muted mb20 tabular-nums">
       <?= e(__("blog.archive.results_summary", [
         "from"  => (int)($paginated["from"] ?? 1),
         "to"    => (int)($paginated["to"] ?? count($articles)),
@@ -77,7 +77,7 @@ foreach ($categories as $cat) {
     ]); ?>
   <?php else: ?>
     <div class="np-side-box p32 text-c">
-      <p class="x20 text-muted"><?= e(__("blog.archive.no_results")) ?></p>
+      <p class="text-size-base text-muted"><?= e(__("blog.archive.no_results")) ?></p>
     </div>
   <?php endif; ?>
 </section>

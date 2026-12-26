@@ -11,12 +11,12 @@ $articles = $paginated["data"] ?? [];
     <header class="np-section-banner pb24 mb28">
       <div class="np-icon-heading flex flex-row center-start gap10 mb10">
         <?= svg((string)($category["icon"] ?? "Custom/newspaper"), "x20 color2") ?>
-        <span class="x18 bold600 color2 tabular-nums">
+        <span class="text-size-sm bold500 color2 tabular-nums">
           <?= e(__("blog.category.badge")) ?> · <?= e((string)($category["edition_code"] ?? "")) ?>
         </span>
       </div>
-      <h1 class="x38 bold600 mb10"><?= e((string)($category["name"] ?? "")) ?></h1>
-      <p class="x20 text-muted line-h15"><?= e((string)($category["description"] ?? "")) ?></p>
+      <h1 class="np-page-h1 mb10"><?= e((string)($category["name"] ?? "")) ?></h1>
+      <p class="text-size-base text-muted line-h15"><?= e((string)($category["description"] ?? "")) ?></p>
     </header>
 
     <?php if (!empty($articles)): ?>
@@ -29,7 +29,7 @@ $articles = $paginated["data"] ?? [];
       ]); ?>
     <?php else: ?>
       <div class="np-side-box p28 text-c">
-        <p class="x20 text-muted"><?= e(__("blog.category.empty")) ?></p>
+        <p class="text-size-base text-muted"><?= e(__("blog.category.empty")) ?></p>
       </div>
     <?php endif; ?>
   </div>

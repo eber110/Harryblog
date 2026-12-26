@@ -34,11 +34,11 @@ $val = static function (string $key, mixed $default = "") use ($editCategory): m
   <div class="np-admin-split gap28">
     <div class="np-side-box p24 br4">
       <div class="flex flex-row center-between gap12 pb14 mb20 np-border-bottom">
-        <h2 class="x24 bold600">
+        <h2 class="np-panel-h2">
           <?= e($isEdit ? __("blog.admin.cat_edit") : __("blog.admin.cat_new")) ?>
         </h2>
         <?php if ($isEdit): ?>
-          <a href="<?= eUrl(langUrl("/redaccion/categorias")) ?>" class="np-inline-link x18">
+          <a href="<?= eUrl(langUrl("/redaccion/categorias")) ?>" class="np-inline-link text-size-sm">
             <?= e(__("blog.admin.cat_cancel_edit")) ?>
           </a>
         <?php endif; ?>
@@ -103,7 +103,7 @@ $val = static function (string $key, mixed $default = "") use ($editCategory): m
         ]) ?>
 
         <?php if (!empty($formErrors) && is_array($formErrors)): ?>
-          <ul class="np-field-errors x18" role="alert">
+          <ul class="np-field-errors text-size-sm" role="alert">
             <?php foreach ($formErrors as $errList): ?>
               <?php foreach ((array)$errList as $errMsg): ?>
                 <li><?= e((string)$errMsg) ?></li>
@@ -141,24 +141,24 @@ $val = static function (string $key, mixed $default = "") use ($editCategory): m
                   <div class="flex flex-row center-start gap10">
                     <?= svg((string)($cat["icon"] ?? "Custom/newspaper"), "x18 color2") ?>
                     <div>
-                      <a href="<?= eUrl(langUrl("/seccion/" . (string)$cat["slug"])) ?>" class="np-headline-link bold600 x20">
+                      <a href="<?= eUrl(langUrl("/seccion/" . (string)$cat["slug"])) ?>" class="np-headline-link bold500 text-size-base">
                         <?= e((string)$cat["name"]) ?>
                       </a>
-                      <div class="x18 text-muted">/seccion/<?= e((string)$cat["slug"]) ?></div>
+                      <div class="text-size-sm text-muted">/seccion/<?= e((string)$cat["slug"]) ?></div>
                     </div>
                   </div>
                 </td>
-                <td class="x18 tabular-nums"><?= e((string)($cat["edition_code"] ?? "")) ?></td>
-                <td class="text-r x18 tabular-nums"><?= e((string)(int)($cat["total_articles_count"] ?? $cat["articles_count"] ?? 0)) ?></td>
+                <td class="text-size-sm tabular-nums"><?= e((string)($cat["edition_code"] ?? "")) ?></td>
+                <td class="text-r text-size-sm tabular-nums"><?= e((string)(int)($cat["total_articles_count"] ?? $cat["articles_count"] ?? 0)) ?></td>
                 <td class="text-r">
                   <div class="flex flex-row center-end gap8">
-                    <a href="<?= eUrl(langUrl("/redaccion/categorias/" . (int)$cat["id"] . "/editar")) ?>" class="np-util-btn flex flex-row center-center gap6 x18" aria-label="<?= e(__("global.edit")) ?>">
+                    <a href="<?= eUrl(langUrl("/redaccion/categorias/" . (int)$cat["id"] . "/editar")) ?>" class="np-util-btn flex flex-row center-center gap6 text-size-sm" aria-label="<?= e(__("global.edit")) ?>">
                       <?= svg("edit", "x16") ?>
                       <span><?= e(__("global.edit")) ?></span>
                     </a>
                     <form action="<?= eUrl(langUrl("/redaccion/categorias/" . (int)$cat["id"] . "/eliminar")) ?>" method="POST" class="inline" data-confirm="<?= e(__("blog.admin.cat_delete_confirm")) ?>">
                       <?= csrf_field() ?>
-                      <button type="submit" class="np-util-btn np-btn-danger flex flex-row center-center gap6 x18" aria-label="<?= e(__("global.delete")) ?>">
+                      <button type="submit" class="np-util-btn np-btn-danger flex flex-row center-center gap6 text-size-sm" aria-label="<?= e(__("global.delete")) ?>">
                         <?= svg("trash", "x16") ?>
                       </button>
                     </form>
@@ -169,7 +169,7 @@ $val = static function (string $key, mixed $default = "") use ($editCategory): m
           </tbody>
         </table>
       <?php else: ?>
-        <p class="x20 text-muted"><?= e(__("blog.admin.cat_empty")) ?></p>
+        <p class="text-size-base text-muted"><?= e(__("blog.admin.cat_empty")) ?></p>
       <?php endif; ?>
     </div>
   </div>

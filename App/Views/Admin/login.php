@@ -10,8 +10,8 @@ use Base\Module\Session;
   <div class="np-side-box p32 br4">
     <div class="text-c pb20 mb24 np-border-bottom">
       <div class="flex flex-row center-center mb10"><?= svg("lock", "x28 color2") ?></div>
-      <h1 id="login-heading" class="x28 bold600"><?= e(__("blog.admin.login_title")) ?></h1>
-      <p class="x18 text-muted mt8"><?= e(__("blog.admin.login_subtitle")) ?></p>
+      <h1 id="login-heading" class="np-login-h1"><?= e(__("blog.admin.login_title")) ?></h1>
+      <p class="text-size-sm text-muted mt8"><?= e(__("blog.admin.login_subtitle")) ?></p>
     </div>
 
     <form action="<?= eUrl(langUrl("/redaccion/acceso")) ?>" method="POST" class="flex flex-column gap18">

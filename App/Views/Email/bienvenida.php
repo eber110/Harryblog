@@ -15,11 +15,11 @@
     </tr>
     <tr>
       <td style="padding-top:20px;font-size:15px;line-height:1.6;">
-        <p style="margin:0 0 12px 0;">Hola <?= e((string)($name ?? "")) ?>,</p>
-        <p style="margin:0 0 14px 0;">Tu suscripción a la edición digital de <strong><?= e(__("blog.brand.name")) ?></strong>, dirigida por <?= e(AUTHOR_NAME) ?>, quedó confirmada.</p>
-        <p style="margin:0 0 18px 0;">Recibirás nuestros nuevos despachos sobre programación, desarrollo de videojuegos y nuevas tecnologías de software.</p>
+        <p style="margin:0 0 12px 0;"><?= e(__("blog.mail.welcome_greeting", ["name" => (string)($name ?? "")])) ?></p>
+        <p style="margin:0 0 14px 0;"><?= e(__("blog.mail.welcome_confirmed", ["brand" => __("blog.brand.name"), "author" => AUTHOR_NAME])) ?></p>
+        <p style="margin:0 0 18px 0;"><?= e(__("blog.mail.welcome_body")) ?></p>
         <p style="margin:0;">
-          <a href="<?= eUrl((string)($siteUrl ?? "http://harry")) ?>" style="display:inline-block;background-color:#1C1915;color:#FAF6EA;text-decoration:none;padding:10px 18px;font-size:14px;">Leer Primera Plana</a>
+          <a href="<?= eUrl((string)($siteUrl ?? "http://harry")) ?>" style="display:inline-block;background-color:#1C1915;color:#FAF6EA;text-decoration:none;padding:10px 18px;font-size:14px;"><?= e(__("blog.mail.welcome_cta")) ?></a>
         </p>
       </td>
     </tr>

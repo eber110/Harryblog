@@ -48,7 +48,7 @@ $defaultCategoryId = !empty($categoryOptions) ? (string)$categoryOptions[0]["val
   ]); ?>
 
   <div class="mb18">
-    <a href="<?= eUrl(langUrl("/redaccion/articulos")) ?>" class="np-inline-link x18 flex flex-row center-start gap8">
+    <a href="<?= eUrl(langUrl("/redaccion/articulos")) ?>" class="np-inline-link text-size-sm flex flex-row center-start gap8">
       <?= svg("arrow-l-l", "x16") ?>
       <span><?= e(__("blog.admin.form.back_list")) ?></span>
     </a>
@@ -132,7 +132,7 @@ $defaultCategoryId = !empty($categoryOptions) ? (string)$categoryOptions[0]["val
       ]); ?>
 
       <?php if (!empty($formErrors) && is_array($formErrors)): ?>
-        <ul class="np-field-errors x18" role="alert">
+        <ul class="np-field-errors text-size-sm" role="alert">
           <?php foreach ($formErrors as $errList): ?>
             <?php foreach ((array)$errList as $errMsg): ?>
               <li><?= e((string)$errMsg) ?></li>

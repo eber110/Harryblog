@@ -8,17 +8,17 @@ $categories = $categories ?? [];
 
     <div class="np-footer-grid gap32 pb28">
       <div class="np-footer-col">
-        <a href="<?= eUrl(langUrl("/")) ?>" class="np-footer-brand fontMasthead x34"><?= e(__("blog.brand.name")) ?></a>
-        <p class="x18 text-muted mt14 line-h15"><?= e(__("blog.brand.motto")) ?></p>
-        <p class="x18 text-muted mt14">
+        <a href="<?= eUrl(langUrl("/")) ?>" class="np-footer-brand fontMasthead"><?= e(__("blog.brand.name")) ?></a>
+        <p class="text-size-sm text-muted mt14 line-h15"><?= e(__("blog.brand.motto")) ?></p>
+        <p class="text-size-sm text-muted mt14">
           <?= e(AUTHOR_NAME) ?> · <a href="mailto:<?= e(AUTHOR_EMAIL) ?>" class="np-inline-link"><?= e(AUTHOR_EMAIL) ?></a>
         </p>
       </div>
 
       <div class="np-footer-col">
-        <h2 class="np-footer-heading x20 bold600 mb14"><?= e(__("blog.home.sections_heading")) ?></h2>
+        <h2 class="np-footer-heading text-size-lg bold500 mb14"><?= e(__("blog.home.sections_heading")) ?></h2>
         <nav aria-label="<?= e(__("blog.nav.footer_label")) ?>">
-          <ul class="np-footer-links flex flex-column gap10 x18">
+          <ul class="np-footer-links flex flex-column gap10 text-size-sm">
             <?php foreach ($categories as $cat): ?>
               <li>
                 <a href="<?= eUrl(langUrl("/seccion/" . (string)$cat["slug"])) ?>" class="np-footer-link">
@@ -33,8 +33,8 @@ $categories = $categories ?? [];
       </div>
 
       <div class="np-footer-col">
-        <h2 class="np-footer-heading x20 bold600 mb14"><?= e(__("blog.about.profiles_title")) ?></h2>
-        <ul class="np-footer-links flex flex-column gap10 x18">
+        <h2 class="np-footer-heading text-size-lg bold500 mb14"><?= e(__("blog.about.profiles_title")) ?></h2>
+        <ul class="np-footer-links flex flex-column gap10 text-size-sm">
           <li>
             <a href="<?= eUrl(AUTHOR_WEBSITE) ?>" target="_blank" rel="noopener noreferrer" class="np-footer-link flex flex-row center-start gap8">
               <?= svg("globe", "x16") ?><span>ebersanchez.cl</span>
@@ -66,7 +66,7 @@ $categories = $categories ?? [];
 
     <div class="np-single-rule mt20 mb20" aria-hidden="true"></div>
 
-    <div class="flex flex-row flex-column-sml center-between gap14 x18 text-muted">
+    <div class="flex flex-row flex-column-sml center-between gap14 text-size-sm text-muted">
       <span><?= e(__("blog.brand.copyright", ["year" => date("Y")])) ?></span>
       <span><?= e(__("blog.brand.powered_by")) ?></span>
     </div>

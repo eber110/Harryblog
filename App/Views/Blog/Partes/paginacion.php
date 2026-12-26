@@ -18,9 +18,9 @@ $buildPageUrl = static function (int $p) use ($baseUrl, $queryExtra): string {
   return $baseUrl . "?" . http_build_query($params);
 };
 ?>
-<nav class="np-pagination flex flex-row center-between gap12 mt32 pt20 text-protected" aria-label="Paginación">
+<nav class="np-pagination flex flex-row center-between gap12 mt32 pt20 text-protected" aria-label="<?= e(__("blog.archive.pagination_aria")) ?>">
   <?php if ($current > 1): ?>
-    <a href="<?= eUrl($buildPageUrl($current - 1)) ?>" class="np-btn-secondary flex flex-row center-center gap8 x18">
+    <a href="<?= eUrl($buildPageUrl($current - 1)) ?>" class="np-btn-secondary flex flex-row center-center gap8 text-size-sm">
       <?= svg("arrow-l-l", "x16") ?>
       <span><?= e(__("blog.archive.page_prev")) ?></span>
     </a>
@@ -28,12 +28,12 @@ $buildPageUrl = static function (int $p) use ($baseUrl, $queryExtra): string {
     <span></span>
   <?php endif; ?>
 
-  <span class="x18 text-muted tabular-nums">
+  <span class="text-size-sm text-muted tabular-nums">
     <?= e(__("blog.archive.page_indicator", ["current" => $current, "last" => $last])) ?>
   </span>
 
   <?php if ($current < $last): ?>
-    <a href="<?= eUrl($buildPageUrl($current + 1)) ?>" class="np-btn-secondary flex flex-row center-center gap8 x18">
+    <a href="<?= eUrl($buildPageUrl($current + 1)) ?>" class="np-btn-secondary flex flex-row center-center gap8 text-size-sm">
       <span><?= e(__("blog.archive.page_next")) ?></span>
       <?= svg("arrow-r-l", "x16") ?>
     </a>

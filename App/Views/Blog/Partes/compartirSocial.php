@@ -16,11 +16,11 @@ $sharesCount = (int)($sharesCount ?? 0);
   data-share-endpoint="<?= eUrl(langUrl("/api/v1/articulos/" . $articleSlug . "/compartir")) ?>"
 >
   <div class="flex flex-row flex-column-sml center-between gap10 mb14">
-    <h2 id="share-dispatch-heading" class="np-icon-heading x18 bold600 flex flex-row center-start gap8">
+    <h2 id="share-dispatch-heading" class="np-icon-heading text-size-sm bold500 flex flex-row center-start gap8">
       <?= svg("share-node", "x16 color2") ?>
       <span><?= e(__("blog.share.heading")) ?></span>
     </h2>
-    <span class="np-share-counter x18 text-muted tabular-nums" data-share-counter>
+    <span class="np-share-counter text-size-sm text-muted tabular-nums" data-share-counter>
       <?= e(__("blog.article.shares_label", ["count" => number_format($sharesCount, 0, ",", ".")])) ?>
     </span>
   </div>
@@ -30,7 +30,7 @@ $sharesCount = (int)($sharesCount ?? 0);
       <a
         href="<?= eUrl((string)$item["url"]) ?>"
         <?php if (!empty($item["external"])): ?>target="_blank" rel="noopener noreferrer"<?php endif; ?>
-        class="np-share-pill flex flex-row center-center gap6 x18 focus-ring2"
+        class="np-share-pill flex flex-row center-center gap6 text-size-sm focus-ring2"
         data-share-network="<?= e((string)$item["key"]) ?>"
         aria-label="<?= e(__("blog.share.share_on", ["network" => (string)$item["label"]])) ?>"
       >
@@ -41,7 +41,7 @@ $sharesCount = (int)($sharesCount ?? 0);
 
     <button
       type="button"
-      class="np-share-pill np-share-copy flex flex-row center-center gap6 x18 focus-ring2"
+      class="np-share-pill np-share-copy flex flex-row center-center gap6 text-size-sm focus-ring2"
       data-copy-url="<?= eUrl($articleUrl) ?>"
       data-copied-text="<?= e(__("blog.share.link_copied")) ?>"
     >
