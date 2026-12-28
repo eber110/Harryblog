@@ -1,9 +1,9 @@
 {
     "name": "eber/harryblog",
-    "description": "El Profeta del Código — Blog editorial de programación, videojuegos y nuevas tecnologías sobre Eber Framework",
+    "description": "El Profeta del C\u00f3digo \u2014 Blog editorial de programaci\u00f3n, videojuegos y nuevas tecnolog\u00edas sobre Eber Framework",
     "authors": [
         {
-            "name": "Eber Sánchez Cornejo",
+            "name": "Eber S\u00e1nchez Cornejo",
             "email": "contacto@ebersanchez.cl"
         }
     ],
@@ -95,6 +95,13 @@
         "idx:docs": "@php vendor/eber/framework/Base/ScriptComposer/IndexCli.php docs",
         "idx:sync": "@php vendor/eber/framework/Base/ScriptComposer/IndexCli.php sync",
         "idx:watch": "@php vendor/eber/framework/Base/ScriptComposer/IndexCli.php watch",
-        "idx:status": "@php vendor/eber/framework/Base/ScriptComposer/IndexCli.php status"
+        "idx:status": "@php vendor/eber/framework/Base/ScriptComposer/IndexCli.php status",
+        "mcp:social": "@php vendor/eber/framework/Base/ScriptComposer/McpSocialEntrypoint.php",
+        "social:capabilities": "@php vendor/eber/framework/Base/ScriptComposer/SocialCli.php capabilities",
+        "social:status": "@php vendor/eber/framework/Base/ScriptComposer/SocialCli.php status",
+        "social:refresh-tokens": "@php vendor/eber/framework/Base/ScriptComposer/SocialCli.php refresh-tokens",
+        "social:publish-due": "@php vendor/eber/framework/Base/ScriptComposer/SocialCli.php publish-due",
+        "alert:status": "@php vendor/eber/framework/Base/ScriptComposer/AlertCli.php status",
+        "alert:test": "@php vendor/eber/framework/Base/ScriptComposer/AlertCli.php test"
     }
 }
